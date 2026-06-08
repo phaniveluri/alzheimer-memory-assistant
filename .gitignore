@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+logs/
+*.log
+assistant_audio.wav
+voice_eval_audio.wav
+edge_response.mp3
+xtts_env/

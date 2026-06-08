@@ -1,0 +1,4 @@
+{"original_text": "The pills are on the bathroom shelf.", "type": "medical", "item": "pills/medicine", "person": "", "location": "bathroom shelf", "time": "", "date": ""}
+{"original_text": "Pick up prescriptions at 4am on Sunday.", "type": "medical", "item": "prescription", "person": "", "location": "", "time": "4 AM", "date": "Sunday"}
+{"original_text": "Emma is my granddaughter.", "type": "person", "item": "", "person": "Emma", "relationship": "granddaughter", "location": "", "time": "", "date": ""}
+{"original_text": "Emma is visiting Saturday.", "type": "person_event", "item": "", "person": "Emma", "relationship": "", "event": "visiting", "location": "", "time": "", "date": "Saturday"}

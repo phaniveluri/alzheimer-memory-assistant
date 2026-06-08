@@ -1,0 +1,4430 @@
+{
+  "summary": {
+    "total_cases": 165,
+    "clean_cases": 100,
+    "noisy_cases": 55,
+    "comfort_cases": 10,
+    "clean_object_accuracy": 100.0,
+    "noisy_object_accuracy": 100.0,
+    "clean_relationship_accuracy": 100.0,
+    "noisy_relationship_accuracy": 100.0,
+    "clean_event_accuracy": 100.0,
+    "noisy_event_accuracy": 100.0,
+    "comfort_detection_accuracy": 100.0,
+    "clean_object_extraction_accuracy": 100.0,
+    "noisy_object_extraction_accuracy": 100.0,
+    "clean_relationship_extraction_accuracy": 100.0,
+    "noisy_relationship_extraction_accuracy": 100.0,
+    "clean_event_extraction_accuracy": 100.0,
+    "noisy_event_extraction_accuracy": 100.0,
+    "average_response_time_sec": 0.00039727333509786565,
+    "clean_average_response_time_sec": 0.0004131950013106689,
+    "noisy_average_response_time_sec": 0.00041084182131188835,
+    "average_extraction_time_sec": 0.00016484484923156824,
+    "average_retrieval_time_sec": 0.00039727333509786565
+  },
+  "failed_cases": [],
+  "results": [
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My glasses are on the nightstand.",
+      "memory": "My glasses are on the nightstand.",
+      "question": "Where are my glasses?",
+      "expected_answer": "Your glasses are on the nightstand.",
+      "actual_answer": "Your glasses are on the nightstand.",
+      "expected_fields": {
+        "item": "glasses",
+        "location": "nightstand"
+      },
+      "actual_fields": {
+        "item": "glasses",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "nightstand",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.001857800001744181,
+      "retrieval_time_sec": 0.0004382000188343227,
+      "response_time_sec": 0.0004382000188343227
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My backpack is on the closet.",
+      "memory": "My backpack is on the closet.",
+      "question": "Where is my backpack?",
+      "expected_answer": "Your backpack is on the closet.",
+      "actual_answer": "Your backpack is on the closet.",
+      "expected_fields": {
+        "item": "backpack",
+        "location": "closet"
+      },
+      "actual_fields": {
+        "item": "backpack",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "closet",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.370000144466758e-05,
+      "retrieval_time_sec": 0.00037099997280165553,
+      "response_time_sec": 0.00037099997280165553
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My coffee cup is on the table.",
+      "memory": "My coffee cup is on the table.",
+      "question": "Where is my coffee cup?",
+      "expected_answer": "Your coffee cup is on the table.",
+      "actual_answer": "Your coffee cup is on the table.",
+      "expected_fields": {
+        "item": "coffee cup",
+        "location": "table"
+      },
+      "actual_fields": {
+        "item": "coffee cup",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.330005660653114e-05,
+      "retrieval_time_sec": 0.00036800000816583633,
+      "response_time_sec": 0.00036800000816583633
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My car key is on the car.",
+      "memory": "My car key is on the car.",
+      "question": "Where is my car key?",
+      "expected_answer": "Your car key is on the car.",
+      "actual_answer": "Your car key is on the car.",
+      "expected_fields": {
+        "item": "car key",
+        "location": "car"
+      },
+      "actual_fields": {
+        "item": "car key",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "car",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.5999960750341415e-05,
+      "retrieval_time_sec": 0.0003721999819390476,
+      "response_time_sec": 0.0003721999819390476
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My pills are on the drawer.",
+      "memory": "My pills are on the drawer.",
+      "question": "Where are my pills?",
+      "expected_answer": "Your pills are on the drawer.",
+      "actual_answer": "Your pills are on the drawer.",
+      "expected_fields": {
+        "item": "pills",
+        "location": "drawer"
+      },
+      "actual_fields": {
+        "item": "pills",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "drawer",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.959997022524476e-05,
+      "retrieval_time_sec": 0.00036750000435858965,
+      "response_time_sec": 0.00036750000435858965
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My phone is on the kitchen counter.",
+      "memory": "My phone is on the kitchen counter.",
+      "question": "Where is my phone?",
+      "expected_answer": "Your phone is on the kitchen counter.",
+      "actual_answer": "Your phone is on the kitchen counter.",
+      "expected_fields": {
+        "item": "phone",
+        "location": "kitchen counter"
+      },
+      "actual_fields": {
+        "item": "phone",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "kitchen counter",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.370000144466758e-05,
+      "retrieval_time_sec": 0.0003557000309228897,
+      "response_time_sec": 0.0003557000309228897
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My notebook is on the desk.",
+      "memory": "My notebook is on the desk.",
+      "question": "Where is my notebook?",
+      "expected_answer": "Your notebook is on the desk.",
+      "actual_answer": "Your notebook is on the desk.",
+      "expected_fields": {
+        "item": "notebook",
+        "location": "desk"
+      },
+      "actual_fields": {
+        "item": "notebook",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "desk",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.0099974032491446e-05,
+      "retrieval_time_sec": 0.00036290002753958106,
+      "response_time_sec": 0.00036290002753958106
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My remote control is on the sofa.",
+      "memory": "My remote control is on the sofa.",
+      "question": "Where is my remote control?",
+      "expected_answer": "Your remote control is on the sofa.",
+      "actual_answer": "Your remote control is on the sofa.",
+      "expected_fields": {
+        "item": "remote control",
+        "location": "sofa"
+      },
+      "actual_fields": {
+        "item": "remote control",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "sofa",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.6800025049597025e-05,
+      "retrieval_time_sec": 0.0003858000272884965,
+      "response_time_sec": 0.0003858000272884965
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My water bottle is on the front porch.",
+      "memory": "My water bottle is on the front porch.",
+      "question": "Where is my water bottle?",
+      "expected_answer": "Your water bottle is on the front porch.",
+      "actual_answer": "Your water bottle is on the front porch.",
+      "expected_fields": {
+        "item": "water bottle",
+        "location": "front porch"
+      },
+      "actual_fields": {
+        "item": "water bottle",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "front porch",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.400000372901559e-05,
+      "retrieval_time_sec": 0.00039030000334605575,
+      "response_time_sec": 0.00039030000334605575
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My umbrella is on the hallway chair.",
+      "memory": "My umbrella is on the hallway chair.",
+      "question": "Where is my umbrella?",
+      "expected_answer": "Your umbrella is on the hallway chair.",
+      "actual_answer": "Your umbrella is on the hallway chair.",
+      "expected_fields": {
+        "item": "umbrella",
+        "location": "hallway chair"
+      },
+      "actual_fields": {
+        "item": "umbrella",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "hallway chair",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.129998316988349e-05,
+      "retrieval_time_sec": 0.0003610999556258321,
+      "response_time_sec": 0.0003610999556258321
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My jacket is on the bed.",
+      "memory": "My jacket is on the bed.",
+      "question": "Where is my jacket?",
+      "expected_answer": "Your jacket is on the bed.",
+      "actual_answer": "Your jacket is on the bed.",
+      "expected_fields": {
+        "item": "jacket",
+        "location": "bed"
+      },
+      "actual_fields": {
+        "item": "jacket",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bed",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.529999569058418e-05,
+      "retrieval_time_sec": 0.00035420001950114965,
+      "response_time_sec": 0.00035420001950114965
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My shoes are on the shoe rack.",
+      "memory": "My shoes are on the shoe rack.",
+      "question": "Where are my shoes?",
+      "expected_answer": "Your shoes are on the shoe rack.",
+      "actual_answer": "Your shoes are on the shoe rack.",
+      "expected_fields": {
+        "item": "shoes",
+        "location": "shoe rack"
+      },
+      "actual_fields": {
+        "item": "shoes",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "shoe rack",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.900002386420965e-05,
+      "retrieval_time_sec": 0.0003546999651007354,
+      "response_time_sec": 0.0003546999651007354
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My reading book is on the bookshelf.",
+      "memory": "My reading book is on the bookshelf.",
+      "question": "Where is my reading book?",
+      "expected_answer": "Your reading book is on the bookshelf.",
+      "actual_answer": "Your reading book is on the bookshelf.",
+      "expected_fields": {
+        "item": "reading book",
+        "location": "bookshelf"
+      },
+      "actual_fields": {
+        "item": "reading book",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bookshelf",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.199998850002885e-05,
+      "retrieval_time_sec": 0.00037889997474849224,
+      "response_time_sec": 0.00037889997474849224
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My hearing aid is on the bathroom shelf.",
+      "memory": "My hearing aid is on the bathroom shelf.",
+      "question": "Where is my hearing aid?",
+      "expected_answer": "Your hearing aid is on the bathroom shelf.",
+      "actual_answer": "Your hearing aid is on the bathroom shelf.",
+      "expected_fields": {
+        "item": "hearing aid",
+        "location": "bathroom shelf"
+      },
+      "actual_fields": {
+        "item": "hearing aid",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bathroom shelf",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.339999916031957e-05,
+      "retrieval_time_sec": 0.0003706999705173075,
+      "response_time_sec": 0.0003706999705173075
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My watch is on the dresser.",
+      "memory": "My watch is on the dresser.",
+      "question": "Where is my watch?",
+      "expected_answer": "Your watch is on the dresser.",
+      "actual_answer": "Your watch is on the dresser.",
+      "expected_fields": {
+        "item": "watch",
+        "location": "dresser"
+      },
+      "actual_fields": {
+        "item": "watch",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "dresser",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.680000711232424e-05,
+      "retrieval_time_sec": 0.000340700033120811,
+      "response_time_sec": 0.000340700033120811
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My charger is on the living room table.",
+      "memory": "My charger is on the living room table.",
+      "question": "Where is my charger?",
+      "expected_answer": "Your charger is on the living room table.",
+      "actual_answer": "Your charger is on the living room table.",
+      "expected_fields": {
+        "item": "charger",
+        "location": "living room table"
+      },
+      "actual_fields": {
+        "item": "charger",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "living room table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.240004975348711e-05,
+      "retrieval_time_sec": 0.0003505999920889735,
+      "response_time_sec": 0.0003505999920889735
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My mail is on the mail basket.",
+      "memory": "My mail is on the mail basket.",
+      "question": "Where is my mail?",
+      "expected_answer": "Your mail is on the mail basket.",
+      "actual_answer": "Your mail is on the mail basket.",
+      "expected_fields": {
+        "item": "mail",
+        "location": "mail basket"
+      },
+      "actual_fields": {
+        "item": "mail",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "mail basket",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.67000063508749e-05,
+      "retrieval_time_sec": 0.0003524000057950616,
+      "response_time_sec": 0.0003524000057950616
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My calendar is on the refrigerator door.",
+      "memory": "My calendar is on the refrigerator door.",
+      "question": "Where is my calendar?",
+      "expected_answer": "Your calendar is on the refrigerator door.",
+      "actual_answer": "Your calendar is on the refrigerator door.",
+      "expected_fields": {
+        "item": "calendar",
+        "location": "refrigerator door"
+      },
+      "actual_fields": {
+        "item": "calendar",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "refrigerator door",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.869996337220073e-05,
+      "retrieval_time_sec": 0.00035280000884085894,
+      "response_time_sec": 0.00035280000884085894
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My medicine bottle is on the medicine cabinet.",
+      "memory": "My medicine bottle is on the medicine cabinet.",
+      "question": "Where is my medicine bottle?",
+      "expected_answer": "Your medicine bottle is on the medicine cabinet.",
+      "actual_answer": "Your medicine bottle is on the medicine cabinet.",
+      "expected_fields": {
+        "item": "medicine bottle",
+        "location": "medicine cabinet"
+      },
+      "actual_fields": {
+        "item": "medicine bottle",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "medicine cabinet",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.170004442334175e-05,
+      "retrieval_time_sec": 0.0003643999807536602,
+      "response_time_sec": 0.0003643999807536602
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My grocery list is on the front table.",
+      "memory": "My grocery list is on the front table.",
+      "question": "Where is my grocery list?",
+      "expected_answer": "Your grocery list is on the front table.",
+      "actual_answer": "Your grocery list is on the front table.",
+      "expected_fields": {
+        "item": "grocery list",
+        "location": "front table"
+      },
+      "actual_fields": {
+        "item": "grocery list",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "front table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.000003147870302e-05,
+      "retrieval_time_sec": 0.00036310002906247973,
+      "response_time_sec": 0.00036310002906247973
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My hat is on the coat rack.",
+      "memory": "My hat is on the coat rack.",
+      "question": "Where is my hat?",
+      "expected_answer": "Your hat is on the coat rack.",
+      "actual_answer": "Your hat is on the coat rack.",
+      "expected_fields": {
+        "item": "hat",
+        "location": "coat rack"
+      },
+      "actual_fields": {
+        "item": "hat",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "coat rack",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.429998807609081e-05,
+      "retrieval_time_sec": 0.0003312000189907849,
+      "response_time_sec": 0.0003312000189907849
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My scarf is on the entry bench.",
+      "memory": "My scarf is on the entry bench.",
+      "question": "Where is my scarf?",
+      "expected_answer": "Your scarf is on the entry bench.",
+      "actual_answer": "Your scarf is on the entry bench.",
+      "expected_fields": {
+        "item": "scarf",
+        "location": "entry bench"
+      },
+      "actual_fields": {
+        "item": "scarf",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "entry bench",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.800001624971628e-05,
+      "retrieval_time_sec": 0.00035309995291754603,
+      "response_time_sec": 0.00035309995291754603
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My purse is on the kitchen chair.",
+      "memory": "My purse is on the kitchen chair.",
+      "question": "Where is my purse?",
+      "expected_answer": "Your purse is on the kitchen chair.",
+      "actual_answer": "Your purse is on the kitchen chair.",
+      "expected_fields": {
+        "item": "purse",
+        "location": "kitchen chair"
+      },
+      "actual_fields": {
+        "item": "purse",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "kitchen chair",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.610000178217888e-05,
+      "retrieval_time_sec": 0.00033080001594498754,
+      "response_time_sec": 0.00033080001594498754
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My tablet is on the charging station.",
+      "memory": "My tablet is on the charging station.",
+      "question": "Where is my tablet?",
+      "expected_answer": "Your tablet is on the charging station.",
+      "actual_answer": "Your tablet is on the charging station.",
+      "expected_fields": {
+        "item": "tablet",
+        "location": "charging station"
+      },
+      "actual_fields": {
+        "item": "tablet",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "charging station",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.650000482797623e-05,
+      "retrieval_time_sec": 0.00033870001789182425,
+      "response_time_sec": 0.00033870001789182425
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My newspaper is on the coffee table.",
+      "memory": "My newspaper is on the coffee table.",
+      "question": "Where is my newspaper?",
+      "expected_answer": "Your newspaper is on the coffee table.",
+      "actual_answer": "Your newspaper is on the coffee table.",
+      "expected_fields": {
+        "item": "newspaper",
+        "location": "coffee table"
+      },
+      "actual_fields": {
+        "item": "newspaper",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "coffee table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.169998621568084e-05,
+      "retrieval_time_sec": 0.0003417999832890928,
+      "response_time_sec": 0.0003417999832890928
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My folder is on the filing cabinet.",
+      "memory": "My folder is on the filing cabinet.",
+      "question": "Where is my folder?",
+      "expected_answer": "Your folder is on the filing cabinet.",
+      "actual_answer": "Your folder is on the filing cabinet.",
+      "expected_fields": {
+        "item": "folder",
+        "location": "filing cabinet"
+      },
+      "actual_fields": {
+        "item": "folder",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "filing cabinet",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.640000406652689e-05,
+      "retrieval_time_sec": 0.00035260000731796026,
+      "response_time_sec": 0.00035260000731796026
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My pen is on the cup holder.",
+      "memory": "My pen is on the cup holder.",
+      "question": "Where is my pen?",
+      "expected_answer": "Your pen is on the cup holder.",
+      "actual_answer": "Your pen is on the cup holder.",
+      "expected_fields": {
+        "item": "pen",
+        "location": "cup holder"
+      },
+      "actual_fields": {
+        "item": "pen",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "cup holder",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.4199987314641476e-05,
+      "retrieval_time_sec": 0.0003377000102773309,
+      "response_time_sec": 0.0003377000102773309
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My flashlight is on the bedside drawer.",
+      "memory": "My flashlight is on the bedside drawer.",
+      "question": "Where is my flashlight?",
+      "expected_answer": "Your flashlight is on the bedside drawer.",
+      "actual_answer": "Your flashlight is on the bedside drawer.",
+      "expected_fields": {
+        "item": "flashlight",
+        "location": "bedside drawer"
+      },
+      "actual_fields": {
+        "item": "flashlight",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bedside drawer",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.7600013203918934e-05,
+      "retrieval_time_sec": 0.0003404999733902514,
+      "response_time_sec": 0.0003404999733902514
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My laundry basket is on the laundry room.",
+      "memory": "My laundry basket is on the laundry room.",
+      "question": "Where is my laundry basket?",
+      "expected_answer": "Your laundry basket is on the laundry room.",
+      "actual_answer": "Your laundry basket is on the laundry room.",
+      "expected_fields": {
+        "item": "laundry basket",
+        "location": "laundry room"
+      },
+      "actual_fields": {
+        "item": "laundry basket",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "laundry room",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.8499961849302053e-05,
+      "retrieval_time_sec": 0.00034879997838288546,
+      "response_time_sec": 0.00034879997838288546
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My blanket is on the guest bed.",
+      "memory": "My blanket is on the guest bed.",
+      "question": "Where is my blanket?",
+      "expected_answer": "Your blanket is on the guest bed.",
+      "actual_answer": "Your blanket is on the guest bed.",
+      "expected_fields": {
+        "item": "blanket",
+        "location": "guest bed"
+      },
+      "actual_fields": {
+        "item": "blanket",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "guest bed",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.480005009099841e-05,
+      "retrieval_time_sec": 0.0003333999775350094,
+      "response_time_sec": 0.0003333999775350094
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My photo album is on the hall closet.",
+      "memory": "My photo album is on the hall closet.",
+      "question": "Where is my photo album?",
+      "expected_answer": "Your photo album is on the hall closet.",
+      "actual_answer": "Your photo album is on the hall closet.",
+      "expected_fields": {
+        "item": "photo album",
+        "location": "hall closet"
+      },
+      "actual_fields": {
+        "item": "photo album",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "hall closet",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.859996261075139e-05,
+      "retrieval_time_sec": 0.0003550999681465328,
+      "response_time_sec": 0.0003550999681465328
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My insurance card is on the top drawer.",
+      "memory": "My insurance card is on the top drawer.",
+      "question": "Where is my insurance card?",
+      "expected_answer": "Your insurance card is on the top drawer.",
+      "actual_answer": "Your insurance card is on the top drawer.",
+      "expected_fields": {
+        "item": "insurance card",
+        "location": "top drawer"
+      },
+      "actual_fields": {
+        "item": "insurance card",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "top drawer",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.9799971748143435e-05,
+      "retrieval_time_sec": 0.0003592000575736165,
+      "response_time_sec": 0.0003592000575736165
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My house key is on the key hook.",
+      "memory": "My house key is on the key hook.",
+      "question": "Where is my house key?",
+      "expected_answer": "Your house key is on the key hook.",
+      "actual_answer": "Your house key is on the key hook.",
+      "expected_fields": {
+        "item": "house key",
+        "location": "key hook"
+      },
+      "actual_fields": {
+        "item": "house key",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "key hook",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.680000711232424e-05,
+      "retrieval_time_sec": 0.0003443000023253262,
+      "response_time_sec": 0.0003443000023253262
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My garage opener is on the garage shelf.",
+      "memory": "My garage opener is on the garage shelf.",
+      "question": "Where is my garage opener?",
+      "expected_answer": "Your garage opener is on the garage shelf.",
+      "actual_answer": "Your garage opener is on the garage shelf.",
+      "expected_fields": {
+        "item": "garage opener",
+        "location": "garage shelf"
+      },
+      "actual_fields": {
+        "item": "garage opener",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "garage shelf",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.029997555539012e-05,
+      "retrieval_time_sec": 0.0003632999723777175,
+      "response_time_sec": 0.0003632999723777175
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My mail key is on the small bowl.",
+      "memory": "My mail key is on the small bowl.",
+      "question": "Where is my mail key?",
+      "expected_answer": "Your mail key is on the small bowl.",
+      "actual_answer": "Your mail key is on the small bowl.",
+      "expected_fields": {
+        "item": "mail key",
+        "location": "small bowl"
+      },
+      "actual_fields": {
+        "item": "mail key",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "small bowl",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.7900015488266945e-05,
+      "retrieval_time_sec": 0.00035669998032972217,
+      "response_time_sec": 0.00035669998032972217
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My tea mug is on the sink.",
+      "memory": "My tea mug is on the sink.",
+      "question": "Where is my tea mug?",
+      "expected_answer": "Your tea mug is on the sink.",
+      "actual_answer": "Your tea mug is on the sink.",
+      "expected_fields": {
+        "item": "tea mug",
+        "location": "sink"
+      },
+      "actual_fields": {
+        "item": "tea mug",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "sink",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.429998807609081e-05,
+      "retrieval_time_sec": 0.00037750002229586244,
+      "response_time_sec": 0.00037750002229586244
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My thermometer is on the bathroom counter.",
+      "memory": "My thermometer is on the bathroom counter.",
+      "question": "Where is my thermometer?",
+      "expected_answer": "Your thermometer is on the bathroom counter.",
+      "actual_answer": "Your thermometer is on the bathroom counter.",
+      "expected_fields": {
+        "item": "thermometer",
+        "location": "bathroom counter"
+      },
+      "actual_fields": {
+        "item": "thermometer",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bathroom counter",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.4999953135848045e-05,
+      "retrieval_time_sec": 0.0003736000508069992,
+      "response_time_sec": 0.0003736000508069992
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My walking cane is on the front door.",
+      "memory": "My walking cane is on the front door.",
+      "question": "Where is my walking cane?",
+      "expected_answer": "Your walking cane is on the front door.",
+      "actual_answer": "Your walking cane is on the front door.",
+      "expected_fields": {
+        "item": "walking cane",
+        "location": "front door"
+      },
+      "actual_fields": {
+        "item": "walking cane",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "front door",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.9200025387108326e-05,
+      "retrieval_time_sec": 0.0003491999814286828,
+      "response_time_sec": 0.0003491999814286828
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My sweater is on the chair.",
+      "memory": "My sweater is on the chair.",
+      "question": "Where is my sweater?",
+      "expected_answer": "Your sweater is on the chair.",
+      "actual_answer": "Your sweater is on the chair.",
+      "expected_fields": {
+        "item": "sweater",
+        "location": "chair"
+      },
+      "actual_fields": {
+        "item": "sweater",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "chair",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.310003714635968e-05,
+      "retrieval_time_sec": 0.0003425999893806875,
+      "response_time_sec": 0.0003425999893806875
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My wallet is on the dresser drawer.",
+      "memory": "My wallet is on the dresser drawer.",
+      "question": "Where is my wallet?",
+      "expected_answer": "Your wallet is on the dresser drawer.",
+      "actual_answer": "Your wallet is on the dresser drawer.",
+      "expected_fields": {
+        "item": "wallet",
+        "location": "dresser drawer"
+      },
+      "actual_fields": {
+        "item": "wallet",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "dresser drawer",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.6600005589425564e-05,
+      "retrieval_time_sec": 0.0003350999904796481,
+      "response_time_sec": 0.0003350999904796481
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My checkbook is on the office desk.",
+      "memory": "My checkbook is on the office desk.",
+      "question": "Where is my checkbook?",
+      "expected_answer": "Your checkbook is on the office desk.",
+      "actual_answer": "Your checkbook is on the office desk.",
+      "expected_fields": {
+        "item": "checkbook",
+        "location": "office desk"
+      },
+      "actual_fields": {
+        "item": "checkbook",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "office desk",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.740001168102026e-05,
+      "retrieval_time_sec": 0.00033930002246052027,
+      "response_time_sec": 0.00033930002246052027
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My address book is on the phone table.",
+      "memory": "My address book is on the phone table.",
+      "question": "Where is my address book?",
+      "expected_answer": "Your address book is on the phone table.",
+      "actual_answer": "Your address book is on the phone table.",
+      "expected_fields": {
+        "item": "address book",
+        "location": "phone table"
+      },
+      "actual_fields": {
+        "item": "address book",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "phone table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.780001472681761e-05,
+      "retrieval_time_sec": 0.0003568000392988324,
+      "response_time_sec": 0.0003568000392988324
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My snack bag is on the pantry shelf.",
+      "memory": "My snack bag is on the pantry shelf.",
+      "question": "Where is my snack bag?",
+      "expected_answer": "Your snack bag is on the pantry shelf.",
+      "actual_answer": "Your snack bag is on the pantry shelf.",
+      "expected_fields": {
+        "item": "snack bag",
+        "location": "pantry shelf"
+      },
+      "actual_fields": {
+        "item": "snack bag",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "pantry shelf",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.75000124424696e-05,
+      "retrieval_time_sec": 0.00034980004420503974,
+      "response_time_sec": 0.00034980004420503974
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My eye drops are on the bathroom drawer.",
+      "memory": "My eye drops are on the bathroom drawer.",
+      "question": "Where are my eye drops?",
+      "expected_answer": "Your eye drops are on the bathroom drawer.",
+      "actual_answer": "Your eye drops are on the bathroom drawer.",
+      "expected_fields": {
+        "item": "eye drops",
+        "location": "bathroom drawer"
+      },
+      "actual_fields": {
+        "item": "eye drops",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bathroom drawer",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.800003418698907e-05,
+      "retrieval_time_sec": 0.00036179996095597744,
+      "response_time_sec": 0.00036179996095597744
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My hand lotion is on the kitchen sink.",
+      "memory": "My hand lotion is on the kitchen sink.",
+      "question": "Where is my hand lotion?",
+      "expected_answer": "Your hand lotion is on the kitchen sink.",
+      "actual_answer": "Your hand lotion is on the kitchen sink.",
+      "expected_fields": {
+        "item": "hand lotion",
+        "location": "kitchen sink"
+      },
+      "actual_fields": {
+        "item": "hand lotion",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "kitchen sink",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.919996717944741e-05,
+      "retrieval_time_sec": 0.0003529999521560967,
+      "response_time_sec": 0.0003529999521560967
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My shopping bag is on the entry table.",
+      "memory": "My shopping bag is on the entry table.",
+      "question": "Where is my shopping bag?",
+      "expected_answer": "Your shopping bag is on the entry table.",
+      "actual_answer": "Your shopping bag is on the entry table.",
+      "expected_fields": {
+        "item": "shopping bag",
+        "location": "entry table"
+      },
+      "actual_fields": {
+        "item": "shopping bag",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "entry table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.900002386420965e-05,
+      "retrieval_time_sec": 0.00034630001755431294,
+      "response_time_sec": 0.00034630001755431294
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My slippers are on the bedroom floor.",
+      "memory": "My slippers are on the bedroom floor.",
+      "question": "Where are my slippers?",
+      "expected_answer": "Your slippers are on the bedroom floor.",
+      "actual_answer": "Your slippers are on the bedroom floor.",
+      "expected_fields": {
+        "item": "slippers",
+        "location": "bedroom floor"
+      },
+      "actual_fields": {
+        "item": "slippers",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bedroom floor",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.730001091957092e-05,
+      "retrieval_time_sec": 0.00035500002559274435,
+      "response_time_sec": 0.00035500002559274435
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My radio is on the side table.",
+      "memory": "My radio is on the side table.",
+      "question": "Where is my radio?",
+      "expected_answer": "Your radio is on the side table.",
+      "actual_answer": "Your radio is on the side table.",
+      "expected_fields": {
+        "item": "radio",
+        "location": "side table"
+      },
+      "actual_fields": {
+        "item": "radio",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "side table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.539999645203352e-05,
+      "retrieval_time_sec": 0.0003412999794818461,
+      "response_time_sec": 0.0003412999794818461
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My remote is on the TV stand.",
+      "memory": "My remote is on the TV stand.",
+      "question": "Where is my remote?",
+      "expected_answer": "Your remote is on the TV stand.",
+      "actual_answer": "Your remote is on the tv stand.",
+      "expected_fields": {
+        "item": "remote",
+        "location": "TV stand"
+      },
+      "actual_fields": {
+        "item": "remote",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "tv stand",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.4599990360438824e-05,
+      "retrieval_time_sec": 0.0003304000128991902,
+      "response_time_sec": 0.0003304000128991902
+    },
+    {
+      "mode": "clean",
+      "category": "object",
+      "input": "My pill box is on the nightstand drawer.",
+      "memory": "My pill box is on the nightstand drawer.",
+      "question": "Where is my pill box?",
+      "expected_answer": "Your pill box is on the nightstand drawer.",
+      "actual_answer": "Your pill box is on the nightstand drawer.",
+      "expected_fields": {
+        "item": "pill box",
+        "location": "nightstand drawer"
+      },
+      "actual_fields": {
+        "item": "pill box",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "nightstand drawer",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.9200025387108326e-05,
+      "retrieval_time_sec": 0.0003437999985180795,
+      "response_time_sec": 0.0003437999985180795
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Emma is my granddaughter.",
+      "memory": "Emma is my granddaughter.",
+      "question": "Who is Emma?",
+      "expected_answer": "Emma is your granddaughter.",
+      "actual_answer": "Emma is your granddaughter.",
+      "expected_fields": {
+        "person": "Emma",
+        "relationship": "granddaughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Emma",
+        "relationship": "granddaughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0020352000137791038,
+      "retrieval_time_sec": 0.000451300002168864,
+      "response_time_sec": 0.000451300002168864
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Liam is my grandson.",
+      "memory": "Liam is my grandson.",
+      "question": "Who is Liam?",
+      "expected_answer": "Liam is your grandson.",
+      "actual_answer": "Liam is your grandson.",
+      "expected_fields": {
+        "person": "Liam",
+        "relationship": "grandson"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Liam",
+        "relationship": "grandson",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0001648000325076282,
+      "retrieval_time_sec": 0.00041930004954338074,
+      "response_time_sec": 0.00041930004954338074
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Olivia is my daughter.",
+      "memory": "Olivia is my daughter.",
+      "question": "Who is Olivia?",
+      "expected_answer": "Olivia is your daughter.",
+      "actual_answer": "Olivia is your daughter.",
+      "expected_fields": {
+        "person": "Olivia",
+        "relationship": "daughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Olivia",
+        "relationship": "daughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00018759997328743339,
+      "retrieval_time_sec": 0.00041550002060830593,
+      "response_time_sec": 0.00041550002060830593
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Noah is my son.",
+      "memory": "Noah is my son.",
+      "question": "Who is Noah?",
+      "expected_answer": "Noah is your son.",
+      "actual_answer": "Noah is your son.",
+      "expected_fields": {
+        "person": "Noah",
+        "relationship": "son"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Noah",
+        "relationship": "son",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014190003275871277,
+      "retrieval_time_sec": 0.0004026999813504517,
+      "response_time_sec": 0.0004026999813504517
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Ava is my wife.",
+      "memory": "Ava is my wife.",
+      "question": "Who is Ava?",
+      "expected_answer": "Ava is your wife.",
+      "actual_answer": "Ava is your wife.",
+      "expected_fields": {
+        "person": "Ava",
+        "relationship": "wife"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Ava",
+        "relationship": "wife",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014570000348612666,
+      "retrieval_time_sec": 0.00039329996798187494,
+      "response_time_sec": 0.00039329996798187494
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Ethan is my husband.",
+      "memory": "Ethan is my husband.",
+      "question": "Who is Ethan?",
+      "expected_answer": "Ethan is your husband.",
+      "actual_answer": "Ethan is your husband.",
+      "expected_fields": {
+        "person": "Ethan",
+        "relationship": "husband"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Ethan",
+        "relationship": "husband",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014239997835829854,
+      "retrieval_time_sec": 0.0004027000395581126,
+      "response_time_sec": 0.0004027000395581126
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Mia is my mother.",
+      "memory": "Mia is my mother.",
+      "question": "Who is Mia?",
+      "expected_answer": "Mia is your mother.",
+      "actual_answer": "Mia is your mother.",
+      "expected_fields": {
+        "person": "Mia",
+        "relationship": "mother"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Mia",
+        "relationship": "mother",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00013719999697059393,
+      "retrieval_time_sec": 0.00039080000715330243,
+      "response_time_sec": 0.00039080000715330243
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Lucas is my father.",
+      "memory": "Lucas is my father.",
+      "question": "Who is Lucas?",
+      "expected_answer": "Lucas is your father.",
+      "actual_answer": "Lucas is your father.",
+      "expected_fields": {
+        "person": "Lucas",
+        "relationship": "father"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Lucas",
+        "relationship": "father",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014449999434873462,
+      "retrieval_time_sec": 0.000416700029745698,
+      "response_time_sec": 0.000416700029745698
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Sophia is my sister.",
+      "memory": "Sophia is my sister.",
+      "question": "Who is Sophia?",
+      "expected_answer": "Sophia is your sister.",
+      "actual_answer": "Sophia is your sister.",
+      "expected_fields": {
+        "person": "Sophia",
+        "relationship": "sister"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Sophia",
+        "relationship": "sister",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0001412000274285674,
+      "retrieval_time_sec": 0.00040309998439624906,
+      "response_time_sec": 0.00040309998439624906
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Mason is my brother.",
+      "memory": "Mason is my brother.",
+      "question": "Who is Mason?",
+      "expected_answer": "Mason is your brother.",
+      "actual_answer": "Mason is your brother.",
+      "expected_fields": {
+        "person": "Mason",
+        "relationship": "brother"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Mason",
+        "relationship": "brother",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014519999967887998,
+      "retrieval_time_sec": 0.0004039999912492931,
+      "response_time_sec": 0.0004039999912492931
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Amelia is my friend.",
+      "memory": "Amelia is my friend.",
+      "question": "Who is Amelia?",
+      "expected_answer": "Amelia is your friend.",
+      "actual_answer": "Amelia is your friend.",
+      "expected_fields": {
+        "person": "Amelia",
+        "relationship": "friend"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Amelia",
+        "relationship": "friend",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0001373999984934926,
+      "retrieval_time_sec": 0.0004172999761067331,
+      "response_time_sec": 0.0004172999761067331
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Logan is my neighbor.",
+      "memory": "Logan is my neighbor.",
+      "question": "Who is Logan?",
+      "expected_answer": "Logan is your neighbor.",
+      "actual_answer": "Logan is your neighbor.",
+      "expected_fields": {
+        "person": "Logan",
+        "relationship": "neighbor"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Logan",
+        "relationship": "neighbor",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0005693999701179564,
+      "retrieval_time_sec": 0.0008100999984890223,
+      "response_time_sec": 0.0008100999984890223
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Harper is my granddaughter.",
+      "memory": "Harper is my granddaughter.",
+      "question": "Who is Harper?",
+      "expected_answer": "Harper is your granddaughter.",
+      "actual_answer": "Harper is your granddaughter.",
+      "expected_fields": {
+        "person": "Harper",
+        "relationship": "granddaughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Harper",
+        "relationship": "granddaughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00029090000316500664,
+      "retrieval_time_sec": 0.000820100016426295,
+      "response_time_sec": 0.000820100016426295
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "James is my grandson.",
+      "memory": "James is my grandson.",
+      "question": "Who is James?",
+      "expected_answer": "James is your grandson.",
+      "actual_answer": "James is your grandson.",
+      "expected_fields": {
+        "person": "James",
+        "relationship": "grandson"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "James",
+        "relationship": "grandson",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00034229998709633946,
+      "retrieval_time_sec": 0.0006348000024445355,
+      "response_time_sec": 0.0006348000024445355
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Ella is my daughter.",
+      "memory": "Ella is my daughter.",
+      "question": "Who is Ella?",
+      "expected_answer": "Ella is your daughter.",
+      "actual_answer": "Ella is your daughter.",
+      "expected_fields": {
+        "person": "Ella",
+        "relationship": "daughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Ella",
+        "relationship": "daughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00015540001913905144,
+      "retrieval_time_sec": 0.0004237999673932791,
+      "response_time_sec": 0.0004237999673932791
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Benjamin is my son.",
+      "memory": "Benjamin is my son.",
+      "question": "Who is Benjamin?",
+      "expected_answer": "Benjamin is your son.",
+      "actual_answer": "Benjamin is your son.",
+      "expected_fields": {
+        "person": "Benjamin",
+        "relationship": "son"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Benjamin",
+        "relationship": "son",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014140002895146608,
+      "retrieval_time_sec": 0.00041639996925368905,
+      "response_time_sec": 0.00041639996925368905
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Grace is my wife.",
+      "memory": "Grace is my wife.",
+      "question": "Who is Grace?",
+      "expected_answer": "Grace is your wife.",
+      "actual_answer": "Grace is your wife.",
+      "expected_fields": {
+        "person": "Grace",
+        "relationship": "wife"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Grace",
+        "relationship": "wife",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0001373999984934926,
+      "retrieval_time_sec": 0.0004124999977648258,
+      "response_time_sec": 0.0004124999977648258
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Henry is my husband.",
+      "memory": "Henry is my husband.",
+      "question": "Who is Henry?",
+      "expected_answer": "Henry is your husband.",
+      "actual_answer": "Henry is your husband.",
+      "expected_fields": {
+        "person": "Henry",
+        "relationship": "husband"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Henry",
+        "relationship": "husband",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0001406000228598714,
+      "retrieval_time_sec": 0.0004034999874420464,
+      "response_time_sec": 0.0004034999874420464
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Chloe is my mother.",
+      "memory": "Chloe is my mother.",
+      "question": "Who is Chloe?",
+      "expected_answer": "Chloe is your mother.",
+      "actual_answer": "Chloe is your mother.",
+      "expected_fields": {
+        "person": "Chloe",
+        "relationship": "mother"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Chloe",
+        "relationship": "mother",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014439999358728528,
+      "retrieval_time_sec": 0.000407799961976707,
+      "response_time_sec": 0.000407799961976707
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Jack is my father.",
+      "memory": "Jack is my father.",
+      "question": "Who is Jack?",
+      "expected_answer": "Jack is your father.",
+      "actual_answer": "Jack is your father.",
+      "expected_fields": {
+        "person": "Jack",
+        "relationship": "father"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Jack",
+        "relationship": "father",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014239997835829854,
+      "retrieval_time_sec": 0.0004089000285603106,
+      "response_time_sec": 0.0004089000285603106
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Lily is my sister.",
+      "memory": "Lily is my sister.",
+      "question": "Who is Lily?",
+      "expected_answer": "Lily is your sister.",
+      "actual_answer": "Lily is your sister.",
+      "expected_fields": {
+        "person": "Lily",
+        "relationship": "sister"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Lily",
+        "relationship": "sister",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014600000577047467,
+      "retrieval_time_sec": 0.00045930000487715006,
+      "response_time_sec": 0.00045930000487715006
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Owen is my brother.",
+      "memory": "Owen is my brother.",
+      "question": "Who is Owen?",
+      "expected_answer": "Owen is your brother.",
+      "actual_answer": "Owen is your brother.",
+      "expected_fields": {
+        "person": "Owen",
+        "relationship": "brother"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Owen",
+        "relationship": "brother",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014189997455105186,
+      "retrieval_time_sec": 0.0004162999684922397,
+      "response_time_sec": 0.0004162999684922397
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Nora is my friend.",
+      "memory": "Nora is my friend.",
+      "question": "Who is Nora?",
+      "expected_answer": "Nora is your friend.",
+      "actual_answer": "Nora is your friend.",
+      "expected_fields": {
+        "person": "Nora",
+        "relationship": "friend"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Nora",
+        "relationship": "friend",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014869996812194586,
+      "retrieval_time_sec": 0.000410200038459152,
+      "response_time_sec": 0.000410200038459152
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Samuel is my neighbor.",
+      "memory": "Samuel is my neighbor.",
+      "question": "Who is Samuel?",
+      "expected_answer": "Samuel is your neighbor.",
+      "actual_answer": "Samuel is your neighbor.",
+      "expected_fields": {
+        "person": "Samuel",
+        "relationship": "neighbor"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Samuel",
+        "relationship": "neighbor",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014760001795366406,
+      "retrieval_time_sec": 0.0004133000038564205,
+      "response_time_sec": 0.0004133000038564205
+    },
+    {
+      "mode": "clean",
+      "category": "relationship",
+      "input": "Isla is my granddaughter.",
+      "memory": "Isla is my granddaughter.",
+      "question": "Who is Isla?",
+      "expected_answer": "Isla is your granddaughter.",
+      "actual_answer": "Isla is your granddaughter.",
+      "expected_fields": {
+        "person": "Isla",
+        "relationship": "granddaughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Isla",
+        "relationship": "granddaughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00014560000272467732,
+      "retrieval_time_sec": 0.00041259999852627516,
+      "response_time_sec": 0.00041259999852627516
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Emma is visiting Saturday.",
+      "memory": "Emma is visiting Saturday.",
+      "question": "When is Emma visiting?",
+      "expected_answer": "Emma is visiting Saturday.",
+      "actual_answer": "Emma is visiting Saturday.",
+      "expected_fields": {
+        "person": "Emma",
+        "event": "visiting",
+        "date": "Saturday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Emma",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Saturday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0017522000125609338,
+      "retrieval_time_sec": 0.0004357999423518777,
+      "response_time_sec": 0.0004357999423518777
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Doctor appointment Tuesday at 2 PM.",
+      "memory": "Doctor appointment Tuesday at 2 PM.",
+      "question": "When is my doctor appointment?",
+      "expected_answer": "Your doctor appointment is Tuesday at 2 PM.",
+      "actual_answer": "Your doctor appointment is Tuesday at 2 PM.",
+      "expected_fields": {
+        "event": "doctor appointment",
+        "date": "Tuesday",
+        "time": "2 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "doctor appointment",
+        "location": "",
+        "date": "Tuesday",
+        "time": "2 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00043120002374053,
+      "retrieval_time_sec": 0.0005745000089518726,
+      "response_time_sec": 0.0005745000089518726
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Dentist appointment Friday at 10 AM.",
+      "memory": "Dentist appointment Friday at 10 AM.",
+      "question": "When is my dentist appointment?",
+      "expected_answer": "Your dentist appointment is Friday at 10 AM.",
+      "actual_answer": "Your dentist appointment is Friday at 10 AM.",
+      "expected_fields": {
+        "event": "dentist appointment",
+        "date": "Friday",
+        "time": "10 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "dentist appointment",
+        "location": "",
+        "date": "Friday",
+        "time": "10 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00025560002541169524,
+      "retrieval_time_sec": 0.00045519997365772724,
+      "response_time_sec": 0.00045519997365772724
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Physical therapy appointment Monday at 9 AM.",
+      "memory": "Physical therapy appointment Monday at 9 AM.",
+      "question": "When is my physical therapy appointment?",
+      "expected_answer": "Your physical therapy appointment is Monday at 9 AM.",
+      "actual_answer": "Your physical therapy appointment is Monday at 9 AM.",
+      "expected_fields": {
+        "event": "physical therapy appointment",
+        "date": "Monday",
+        "time": "9 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "physical therapy appointment",
+        "location": "",
+        "date": "Monday",
+        "time": "9 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002680000034160912,
+      "retrieval_time_sec": 0.0005190999945625663,
+      "response_time_sec": 0.0005190999945625663
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Haircut appointment Wednesday at 3 PM.",
+      "memory": "Haircut appointment Wednesday at 3 PM.",
+      "question": "When is my haircut appointment?",
+      "expected_answer": "Your haircut appointment is Wednesday at 3 PM.",
+      "actual_answer": "Your haircut appointment is Wednesday at 3 PM.",
+      "expected_fields": {
+        "event": "haircut appointment",
+        "date": "Wednesday",
+        "time": "3 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "haircut appointment",
+        "location": "",
+        "date": "Wednesday",
+        "time": "3 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002673999988473952,
+      "retrieval_time_sec": 0.0005073000211268663,
+      "response_time_sec": 0.0005073000211268663
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Eye doctor appointment Thursday at 11 AM.",
+      "memory": "Eye doctor appointment Thursday at 11 AM.",
+      "question": "When is my eye doctor appointment?",
+      "expected_answer": "Your eye doctor appointment is Thursday at 11 AM.",
+      "actual_answer": "Your eye doctor appointment is Thursday at 11 AM.",
+      "expected_fields": {
+        "event": "eye doctor appointment",
+        "date": "Thursday",
+        "time": "11 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "eye doctor appointment",
+        "location": "",
+        "date": "Thursday",
+        "time": "11 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002707000239752233,
+      "retrieval_time_sec": 0.0006206000107340515,
+      "response_time_sec": 0.0006206000107340515
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Lunch meeting Friday at 12 PM.",
+      "memory": "Lunch meeting Friday at 12 PM.",
+      "question": "When is my lunch meeting?",
+      "expected_answer": "Your lunch meeting is Friday at 12 PM.",
+      "actual_answer": "Your lunch meeting is Friday at 12 PM.",
+      "expected_fields": {
+        "event": "lunch meeting",
+        "date": "Friday",
+        "time": "12 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "lunch meeting",
+        "location": "",
+        "date": "Friday",
+        "time": "12 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002329999697394669,
+      "retrieval_time_sec": 0.0004943999811075628,
+      "response_time_sec": 0.0004943999811075628
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Family meeting Sunday at 4 PM.",
+      "memory": "Family meeting Sunday at 4 PM.",
+      "question": "When is my family meeting?",
+      "expected_answer": "Your family meeting is Sunday at 4 PM.",
+      "actual_answer": "Your family meeting is Sunday at 4 PM.",
+      "expected_fields": {
+        "event": "family meeting",
+        "date": "Sunday",
+        "time": "4 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "family meeting",
+        "location": "",
+        "date": "Sunday",
+        "time": "4 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002612000098451972,
+      "retrieval_time_sec": 0.00044410000555217266,
+      "response_time_sec": 0.00044410000555217266
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Medication reminder Monday at 8 AM.",
+      "memory": "Medication reminder Monday at 8 AM.",
+      "question": "When is my medication reminder?",
+      "expected_answer": "You have a reminder to take medication Monday at 8 AM.",
+      "actual_answer": "You have a reminder to take medication Monday at 8 AM.",
+      "expected_fields": {
+        "type": "reminder",
+        "task": "take medication",
+        "date": "Monday",
+        "time": "8 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "",
+        "date": "Monday",
+        "time": "8 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0008671999676153064,
+      "retrieval_time_sec": 0.000494500040076673,
+      "response_time_sec": 0.000494500040076673
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Trash reminder Tuesday at 7 AM.",
+      "memory": "Trash reminder Tuesday at 7 AM.",
+      "question": "When is my trash reminder?",
+      "expected_answer": "You have a reminder to trash Tuesday at 7 AM.",
+      "actual_answer": "You have a reminder to trash Tuesday at 7 AM.",
+      "expected_fields": {
+        "type": "reminder",
+        "task": "trash",
+        "date": "Tuesday",
+        "time": "7 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "",
+        "date": "Tuesday",
+        "time": "7 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0001697000116109848,
+      "retrieval_time_sec": 0.0004667000030167401,
+      "response_time_sec": 0.0004667000030167401
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Church event Sunday at 10 AM.",
+      "memory": "Church event Sunday at 10 AM.",
+      "question": "When is my church event?",
+      "expected_answer": "Your church event is Sunday at 10 AM.",
+      "actual_answer": "Your church event is Sunday at 10 AM.",
+      "expected_fields": {
+        "event": "church event",
+        "date": "Sunday",
+        "time": "10 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "church event",
+        "location": "",
+        "date": "Sunday",
+        "time": "10 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00025759998243302107,
+      "retrieval_time_sec": 0.0004540000227279961,
+      "response_time_sec": 0.0004540000227279961
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Community event Saturday at 1 PM.",
+      "memory": "Community event Saturday at 1 PM.",
+      "question": "When is my community event?",
+      "expected_answer": "Your community event is Saturday at 1 PM.",
+      "actual_answer": "Your community event is Saturday at 1 PM.",
+      "expected_fields": {
+        "event": "community event",
+        "date": "Saturday",
+        "time": "1 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "community event",
+        "location": "",
+        "date": "Saturday",
+        "time": "1 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002660999889485538,
+      "retrieval_time_sec": 0.0004425999941304326,
+      "response_time_sec": 0.0004425999941304326
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Sarah is visiting Monday.",
+      "memory": "Sarah is visiting Monday.",
+      "question": "When is Sarah visiting?",
+      "expected_answer": "Sarah is visiting Monday.",
+      "actual_answer": "Sarah is visiting Monday.",
+      "expected_fields": {
+        "person": "Sarah",
+        "event": "visiting",
+        "date": "Monday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Sarah",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Monday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00021889997879043221,
+      "retrieval_time_sec": 0.00042830000165849924,
+      "response_time_sec": 0.00042830000165849924
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "David is visiting Tuesday.",
+      "memory": "David is visiting Tuesday.",
+      "question": "When is David visiting?",
+      "expected_answer": "David is visiting Tuesday.",
+      "actual_answer": "David is visiting Tuesday.",
+      "expected_fields": {
+        "person": "David",
+        "event": "visiting",
+        "date": "Tuesday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "David",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Tuesday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00022350001381710172,
+      "retrieval_time_sec": 0.000570200034417212,
+      "response_time_sec": 0.000570200034417212
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Maria is visiting Wednesday.",
+      "memory": "Maria is visiting Wednesday.",
+      "question": "When is Maria visiting?",
+      "expected_answer": "Maria is visiting Wednesday.",
+      "actual_answer": "Maria is visiting Wednesday.",
+      "expected_fields": {
+        "person": "Maria",
+        "event": "visiting",
+        "date": "Wednesday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Maria",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Wednesday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00022689998149871826,
+      "retrieval_time_sec": 0.0004488999838940799,
+      "response_time_sec": 0.0004488999838940799
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Robert is visiting Thursday.",
+      "memory": "Robert is visiting Thursday.",
+      "question": "When is Robert visiting?",
+      "expected_answer": "Robert is visiting Thursday.",
+      "actual_answer": "Robert is visiting Thursday.",
+      "expected_fields": {
+        "person": "Robert",
+        "event": "visiting",
+        "date": "Thursday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Robert",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Thursday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00022839999292045832,
+      "retrieval_time_sec": 0.00047129997983574867,
+      "response_time_sec": 0.00047129997983574867
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Susan is visiting Friday.",
+      "memory": "Susan is visiting Friday.",
+      "question": "When is Susan visiting?",
+      "expected_answer": "Susan is visiting Friday.",
+      "actual_answer": "Susan is visiting Friday.",
+      "expected_fields": {
+        "person": "Susan",
+        "event": "visiting",
+        "date": "Friday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Susan",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Friday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00021170004038140178,
+      "retrieval_time_sec": 0.0004373999545350671,
+      "response_time_sec": 0.0004373999545350671
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Cardiology appointment Monday at 1 PM.",
+      "memory": "Cardiology appointment Monday at 1 PM.",
+      "question": "When is my cardiology appointment?",
+      "expected_answer": "Your cardiology appointment is Monday at 1 PM.",
+      "actual_answer": "Your cardiology appointment is Monday at 1 PM.",
+      "expected_fields": {
+        "event": "cardiology appointment",
+        "date": "Monday",
+        "time": "1 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "cardiology appointment",
+        "location": "",
+        "date": "Monday",
+        "time": "1 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.000311699986923486,
+      "retrieval_time_sec": 0.000610699993558228,
+      "response_time_sec": 0.000610699993558228
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Pharmacy appointment Tuesday at 5 PM.",
+      "memory": "Pharmacy appointment Tuesday at 5 PM.",
+      "question": "When is my pharmacy appointment?",
+      "expected_answer": "Your pharmacy appointment is Tuesday at 5 PM.",
+      "actual_answer": "Your pharmacy appointment is Tuesday at 5 PM.",
+      "expected_fields": {
+        "event": "pharmacy appointment",
+        "date": "Tuesday",
+        "time": "5 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "pharmacy appointment",
+        "location": "",
+        "date": "Tuesday",
+        "time": "5 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002707000239752233,
+      "retrieval_time_sec": 0.0004971000016666949,
+      "response_time_sec": 0.0004971000016666949
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Bank meeting Wednesday at 2 PM.",
+      "memory": "Bank meeting Wednesday at 2 PM.",
+      "question": "When is my bank meeting?",
+      "expected_answer": "Your bank meeting is Wednesday at 2 PM.",
+      "actual_answer": "Your bank meeting is Wednesday at 2 PM.",
+      "expected_fields": {
+        "event": "bank meeting",
+        "date": "Wednesday",
+        "time": "2 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "bank meeting",
+        "location": "",
+        "date": "Wednesday",
+        "time": "2 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002361999941058457,
+      "retrieval_time_sec": 0.00047770002856850624,
+      "response_time_sec": 0.00047770002856850624
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Garden event Thursday at 6 PM.",
+      "memory": "Garden event Thursday at 6 PM.",
+      "question": "When is my garden event?",
+      "expected_answer": "Your garden event is Thursday at 6 PM.",
+      "actual_answer": "Your garden event is Thursday at 6 PM.",
+      "expected_fields": {
+        "event": "garden event",
+        "date": "Thursday",
+        "time": "6 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "garden event",
+        "location": "",
+        "date": "Thursday",
+        "time": "6 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00023940001847222447,
+      "retrieval_time_sec": 0.0004425000515766442,
+      "response_time_sec": 0.0004425000515766442
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Breakfast meeting Friday at 8 AM.",
+      "memory": "Breakfast meeting Friday at 8 AM.",
+      "question": "When is my breakfast meeting?",
+      "expected_answer": "Your breakfast meeting is Friday at 8 AM.",
+      "actual_answer": "Your breakfast meeting is Friday at 8 AM.",
+      "expected_fields": {
+        "event": "breakfast meeting",
+        "date": "Friday",
+        "time": "8 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "breakfast meeting",
+        "location": "",
+        "date": "Friday",
+        "time": "8 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002408000291325152,
+      "retrieval_time_sec": 0.0004418000462464988,
+      "response_time_sec": 0.0004418000462464988
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Exercise reminder Saturday at 9 AM.",
+      "memory": "Exercise reminder Saturday at 9 AM.",
+      "question": "When is my exercise reminder?",
+      "expected_answer": "You have a reminder to exercise Saturday at 9 AM.",
+      "actual_answer": "You have a reminder to exercise Saturday at 9 AM.",
+      "expected_fields": {
+        "type": "reminder",
+        "task": "exercise",
+        "date": "Saturday",
+        "time": "9 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "",
+        "date": "Saturday",
+        "time": "9 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00016200001118704677,
+      "retrieval_time_sec": 0.00046800001291558146,
+      "response_time_sec": 0.00046800001291558146
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Water plants reminder Sunday at 7 PM.",
+      "memory": "Water plants reminder Sunday at 7 PM.",
+      "question": "When is my water plants reminder?",
+      "expected_answer": "You have a reminder to water plants Sunday at 7 PM.",
+      "actual_answer": "You have a reminder to water plants Sunday at 7 PM.",
+      "expected_fields": {
+        "type": "reminder",
+        "task": "water plants",
+        "date": "Sunday",
+        "time": "7 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "",
+        "date": "Sunday",
+        "time": "7 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00016959995264187455,
+      "retrieval_time_sec": 0.000500100024510175,
+      "response_time_sec": 0.000500100024510175
+    },
+    {
+      "mode": "clean",
+      "category": "event",
+      "input": "Clinic appointment Thursday at 10 AM.",
+      "memory": "Clinic appointment Thursday at 10 AM.",
+      "question": "When is my clinic appointment?",
+      "expected_answer": "Your clinic appointment is Thursday at 10 AM.",
+      "actual_answer": "Your clinic appointment is Thursday at 10 AM.",
+      "expected_fields": {
+        "event": "clinic appointment",
+        "date": "Thursday",
+        "time": "10 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "clinic appointment",
+        "location": "",
+        "date": "Thursday",
+        "time": "10 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002538000117056072,
+      "retrieval_time_sec": 0.00045250001130625606,
+      "response_time_sec": 0.00045250001130625606
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "My glasses are on night stand",
+      "memory": "My glasses are on night stand",
+      "question": "Where's my glass?",
+      "expected_answer": "Your glasses are on the nightstand.",
+      "actual_answer": "Your glasses are on the nightstand.",
+      "expected_fields": {
+        "item": "glasses",
+        "location": "nightstand"
+      },
+      "actual_fields": {
+        "item": "glasses",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "nightstand",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 4.469999112188816e-05,
+      "retrieval_time_sec": 0.00046140002086758614,
+      "response_time_sec": 0.00046140002086758614
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Backpack closet",
+      "memory": "Backpack closet",
+      "question": "Where backpack?",
+      "expected_answer": "Your backpack is in the closet.",
+      "actual_answer": "Your backpack is in the closet.",
+      "expected_fields": {
+        "item": "backpack",
+        "location": "closet"
+      },
+      "actual_fields": {
+        "item": "backpack",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "closet",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00028029998065903783,
+      "retrieval_time_sec": 0.0007513000164180994,
+      "response_time_sec": 0.0007513000164180994
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Coffee cup table",
+      "memory": "Coffee cup table",
+      "question": "Where coffee cup?",
+      "expected_answer": "Your coffee cup is on the table.",
+      "actual_answer": "Your coffee cup is on the table.",
+      "expected_fields": {
+        "item": "coffee cup",
+        "location": "table"
+      },
+      "actual_fields": {
+        "item": "coffee cup",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00022390001686289907,
+      "retrieval_time_sec": 0.0008602000307291746,
+      "response_time_sec": 0.0008602000307291746
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "My car key in car",
+      "memory": "My car key in car",
+      "question": "Where car key?",
+      "expected_answer": "Your car key is in the car.",
+      "actual_answer": "Your car key is in the car.",
+      "expected_fields": {
+        "item": "car key",
+        "location": "car"
+      },
+      "actual_fields": {
+        "item": "car key",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "car",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 5.400000372901559e-05,
+      "retrieval_time_sec": 0.0003263999824412167,
+      "response_time_sec": 0.0003263999824412167
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Pills drawer",
+      "memory": "Pills drawer",
+      "question": "Where pills?",
+      "expected_answer": "Your pills are in the drawer.",
+      "actual_answer": "Your pills are in the drawer.",
+      "expected_fields": {
+        "item": "pills",
+        "location": "drawer"
+      },
+      "actual_fields": {
+        "item": "pills",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "drawer",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 9.250000584870577e-05,
+      "retrieval_time_sec": 0.00031999999191612005,
+      "response_time_sec": 0.00031999999191612005
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Phone kitchen counter",
+      "memory": "Phone kitchen counter",
+      "question": "Where phone?",
+      "expected_answer": "Your phone is on the kitchen counter.",
+      "actual_answer": "Your phone is on the kitchen counter.",
+      "expected_fields": {
+        "item": "phone",
+        "location": "kitchen counter"
+      },
+      "actual_fields": {
+        "item": "phone",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "kitchen counter",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 9.300000965595245e-05,
+      "retrieval_time_sec": 0.0004097000346519053,
+      "response_time_sec": 0.0004097000346519053
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Notebook desk",
+      "memory": "Notebook desk",
+      "question": "Where notebook?",
+      "expected_answer": "Your notebook is on the desk.",
+      "actual_answer": "Your notebook is on the desk.",
+      "expected_fields": {
+        "item": "notebook",
+        "location": "desk"
+      },
+      "actual_fields": {
+        "item": "notebook",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "desk",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00012240000069141388,
+      "retrieval_time_sec": 0.00032480002846568823,
+      "response_time_sec": 0.00032480002846568823
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Remote control sofa",
+      "memory": "Remote control sofa",
+      "question": "Where remote?",
+      "expected_answer": "Your remote control is on the sofa.",
+      "actual_answer": "Your remote control is on the sofa.",
+      "expected_fields": {
+        "item": "remote control",
+        "location": "sofa"
+      },
+      "actual_fields": {
+        "item": "remote control",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "sofa",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00010689999908208847,
+      "retrieval_time_sec": 0.00034660001983866096,
+      "response_time_sec": 0.00034660001983866096
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Water bottle porch",
+      "memory": "Water bottle porch",
+      "question": "Where water bottle?",
+      "expected_answer": "Your water bottle is on the porch.",
+      "actual_answer": "Your water bottle is on the porch.",
+      "expected_fields": {
+        "item": "water bottle",
+        "location": "porch"
+      },
+      "actual_fields": {
+        "item": "water bottle",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "porch",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00015060004079714417,
+      "retrieval_time_sec": 0.00033110001822933555,
+      "response_time_sec": 0.00033110001822933555
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Umbrella hallway chair",
+      "memory": "Umbrella hallway chair",
+      "question": "Where umbrella?",
+      "expected_answer": "Your umbrella is on the hallway chair.",
+      "actual_answer": "Your umbrella is on the hallway chair.",
+      "expected_fields": {
+        "item": "umbrella",
+        "location": "hallway chair"
+      },
+      "actual_fields": {
+        "item": "umbrella",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "hallway chair",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.860003435984254e-05,
+      "retrieval_time_sec": 0.00033980002626776695,
+      "response_time_sec": 0.00033980002626776695
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Jacket bed",
+      "memory": "Jacket bed",
+      "question": "Where jacket?",
+      "expected_answer": "Your jacket is on the bed.",
+      "actual_answer": "Your jacket is on the bed.",
+      "expected_fields": {
+        "item": "jacket",
+        "location": "bed"
+      },
+      "actual_fields": {
+        "item": "jacket",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bed",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.399999933317304e-05,
+      "retrieval_time_sec": 0.00031099998159334064,
+      "response_time_sec": 0.00031099998159334064
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Shoes shoe rack",
+      "memory": "Shoes shoe rack",
+      "question": "Where shoes?",
+      "expected_answer": "Your shoes are on the shoe rack.",
+      "actual_answer": "Your shoes are on the shoe rack.",
+      "expected_fields": {
+        "item": "shoes",
+        "location": "shoe rack"
+      },
+      "actual_fields": {
+        "item": "shoes",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "shoe rack",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.480000542476773e-05,
+      "retrieval_time_sec": 0.0003304000128991902,
+      "response_time_sec": 0.0003304000128991902
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Book bookshelf",
+      "memory": "Book bookshelf",
+      "question": "Where book?",
+      "expected_answer": "Your book is on the bookshelf.",
+      "actual_answer": "Your book is on the bookshelf.",
+      "expected_fields": {
+        "item": "book",
+        "location": "bookshelf"
+      },
+      "actual_fields": {
+        "item": "book",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bookshelf",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 9.210000280290842e-05,
+      "retrieval_time_sec": 0.00030960002914071083,
+      "response_time_sec": 0.00030960002914071083
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Hearing aid bathroom shelf",
+      "memory": "Hearing aid bathroom shelf",
+      "question": "Where hearing aid?",
+      "expected_answer": "Your hearing aid is on the bathroom shelf.",
+      "actual_answer": "Your hearing aid is on the bathroom shelf.",
+      "expected_fields": {
+        "item": "hearing aid",
+        "location": "bathroom shelf"
+      },
+      "actual_fields": {
+        "item": "hearing aid",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "bathroom shelf",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 9.290000889450312e-05,
+      "retrieval_time_sec": 0.0004056000034324825,
+      "response_time_sec": 0.0004056000034324825
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Watch dresser",
+      "memory": "Watch dresser",
+      "question": "Where watch?",
+      "expected_answer": "Your watch is on the dresser.",
+      "actual_answer": "Your watch is on the dresser.",
+      "expected_fields": {
+        "item": "watch",
+        "location": "dresser"
+      },
+      "actual_fields": {
+        "item": "watch",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "dresser",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 9.270000737160444e-05,
+      "retrieval_time_sec": 0.00032079999800771475,
+      "response_time_sec": 0.00032079999800771475
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Charger living room table",
+      "memory": "Charger living room table",
+      "question": "Where charger?",
+      "expected_answer": "Your charger is on the living room table.",
+      "actual_answer": "Your charger is on the living room table.",
+      "expected_fields": {
+        "item": "charger",
+        "location": "living room table"
+      },
+      "actual_fields": {
+        "item": "charger",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "living room table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.58000130392611e-05,
+      "retrieval_time_sec": 0.0003326000296510756,
+      "response_time_sec": 0.0003326000296510756
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Mail basket",
+      "memory": "Mail basket",
+      "question": "Where mail?",
+      "expected_answer": "Your mail is in the basket.",
+      "actual_answer": "Your mail is in the basket.",
+      "expected_fields": {
+        "item": "mail",
+        "location": "basket"
+      },
+      "actual_fields": {
+        "item": "mail",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "basket",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.680002065375447e-05,
+      "retrieval_time_sec": 0.0003081999602727592,
+      "response_time_sec": 0.0003081999602727592
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Calendar refrigerator door",
+      "memory": "Calendar refrigerator door",
+      "question": "Where calendar?",
+      "expected_answer": "Your calendar is on the refrigerator door.",
+      "actual_answer": "Your calendar is on the refrigerator door.",
+      "expected_fields": {
+        "item": "calendar",
+        "location": "refrigerator door"
+      },
+      "actual_fields": {
+        "item": "calendar",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "refrigerator door",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.619995787739754e-05,
+      "retrieval_time_sec": 0.0003399000270292163,
+      "response_time_sec": 0.0003399000270292163
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Grocery list front table",
+      "memory": "Grocery list front table",
+      "question": "Where grocery list?",
+      "expected_answer": "Your grocery list is on the front table.",
+      "actual_answer": "Your grocery list is on the front table.",
+      "expected_fields": {
+        "item": "grocery list",
+        "location": "front table"
+      },
+      "actual_fields": {
+        "item": "grocery list",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "front table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.510000770911574e-05,
+      "retrieval_time_sec": 0.0003831000067293644,
+      "response_time_sec": 0.0003831000067293644
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Hat coat rack",
+      "memory": "Hat coat rack",
+      "question": "Where hat?",
+      "expected_answer": "Your hat is on the coat rack.",
+      "actual_answer": "Your hat is on the coat rack.",
+      "expected_fields": {
+        "item": "hat",
+        "location": "coat rack"
+      },
+      "actual_fields": {
+        "item": "hat",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "coat rack",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.639995940029621e-05,
+      "retrieval_time_sec": 0.00031920004403218627,
+      "response_time_sec": 0.00031920004403218627
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Scarf entry bench",
+      "memory": "Scarf entry bench",
+      "question": "Where scarf?",
+      "expected_answer": "Your scarf is on the entry bench.",
+      "actual_answer": "Your scarf is on the entry bench.",
+      "expected_fields": {
+        "item": "scarf",
+        "location": "entry bench"
+      },
+      "actual_fields": {
+        "item": "scarf",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "entry bench",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 7.800001185387373e-05,
+      "retrieval_time_sec": 0.00031699996907263994,
+      "response_time_sec": 0.00031699996907263994
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Purse kitchen chair",
+      "memory": "Purse kitchen chair",
+      "question": "Where purse?",
+      "expected_answer": "Your purse is on the kitchen chair.",
+      "actual_answer": "Your purse is on the kitchen chair.",
+      "expected_fields": {
+        "item": "purse",
+        "location": "kitchen chair"
+      },
+      "actual_fields": {
+        "item": "purse",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "kitchen chair",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.480000542476773e-05,
+      "retrieval_time_sec": 0.00032410002313554287,
+      "response_time_sec": 0.00032410002313554287
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Tablet charging station",
+      "memory": "Tablet charging station",
+      "question": "Where tablet?",
+      "expected_answer": "Your tablet is on the charging station.",
+      "actual_answer": "Your tablet is on the charging station.",
+      "expected_fields": {
+        "item": "tablet",
+        "location": "charging station"
+      },
+      "actual_fields": {
+        "item": "tablet",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "charging station",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.630001684650779e-05,
+      "retrieval_time_sec": 0.00031729997135698795,
+      "response_time_sec": 0.00031729997135698795
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Newspaper coffee table",
+      "memory": "Newspaper coffee table",
+      "question": "Where newspaper?",
+      "expected_answer": "Your newspaper is on the coffee table.",
+      "actual_answer": "Your newspaper is on the coffee table.",
+      "expected_fields": {
+        "item": "newspaper",
+        "location": "coffee table"
+      },
+      "actual_fields": {
+        "item": "newspaper",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "coffee table",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.03999719209969e-05,
+      "retrieval_time_sec": 0.0003347999881953001,
+      "response_time_sec": 0.0003347999881953001
+    },
+    {
+      "mode": "noisy",
+      "category": "object",
+      "input": "Folder filing cabinet",
+      "memory": "Folder filing cabinet",
+      "question": "Where folder?",
+      "expected_answer": "Your folder is in the filing cabinet.",
+      "actual_answer": "Your folder is in the filing cabinet.",
+      "expected_fields": {
+        "item": "folder",
+        "location": "filing cabinet"
+      },
+      "actual_fields": {
+        "item": "folder",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "filing cabinet",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 8.520000847056508e-05,
+      "retrieval_time_sec": 0.00031970004783943295,
+      "response_time_sec": 0.00031970004783943295
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Emma my granddaughter",
+      "memory": "Emma my granddaughter",
+      "question": "Who Emma?",
+      "expected_answer": "Emma is your granddaughter.",
+      "actual_answer": "Emma is your granddaughter.",
+      "expected_fields": {
+        "person": "Emma",
+        "relationship": "granddaughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Emma",
+        "relationship": "granddaughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00015660002827644348,
+      "retrieval_time_sec": 0.00040829996578395367,
+      "response_time_sec": 0.00040829996578395367
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Liam my grandson",
+      "memory": "Liam my grandson",
+      "question": "Who's Liam?",
+      "expected_answer": "Liam is your grandson.",
+      "actual_answer": "Liam is your grandson.",
+      "expected_fields": {
+        "person": "Liam",
+        "relationship": "grandson"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Liam",
+        "relationship": "grandson",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00013880000915378332,
+      "retrieval_time_sec": 0.0004015000304207206,
+      "response_time_sec": 0.0004015000304207206
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Olivia daughter",
+      "memory": "Olivia daughter",
+      "question": "Who Olivia?",
+      "expected_answer": "Olivia is your daughter.",
+      "actual_answer": "Olivia is your daughter.",
+      "expected_fields": {
+        "person": "Olivia",
+        "relationship": "daughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Olivia",
+        "relationship": "daughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00013940001372247934,
+      "retrieval_time_sec": 0.0004973000031895936,
+      "response_time_sec": 0.0004973000031895936
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Noah my son",
+      "memory": "Noah my son",
+      "question": "Who Noah?",
+      "expected_answer": "Noah is your son.",
+      "actual_answer": "Noah is your son.",
+      "expected_fields": {
+        "person": "Noah",
+        "relationship": "son"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Noah",
+        "relationship": "son",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00013760000001639128,
+      "retrieval_time_sec": 0.0004064999520778656,
+      "response_time_sec": 0.0004064999520778656
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Ava wife",
+      "memory": "Ava wife",
+      "question": "Who Ava?",
+      "expected_answer": "Ava is your wife.",
+      "actual_answer": "Ava is your wife.",
+      "expected_fields": {
+        "person": "Ava",
+        "relationship": "wife"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Ava",
+        "relationship": "wife",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00012879999121651053,
+      "retrieval_time_sec": 0.00048539997078478336,
+      "response_time_sec": 0.00048539997078478336
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Ethan husband",
+      "memory": "Ethan husband",
+      "question": "Who Ethan?",
+      "expected_answer": "Ethan is your husband.",
+      "actual_answer": "Ethan is your husband.",
+      "expected_fields": {
+        "person": "Ethan",
+        "relationship": "husband"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Ethan",
+        "relationship": "husband",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00013870000839233398,
+      "retrieval_time_sec": 0.0003963999915868044,
+      "response_time_sec": 0.0003963999915868044
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Mia mother",
+      "memory": "Mia mother",
+      "question": "Who Mia?",
+      "expected_answer": "Mia is your mother.",
+      "actual_answer": "Mia is your mother.",
+      "expected_fields": {
+        "person": "Mia",
+        "relationship": "mother"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Mia",
+        "relationship": "mother",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00012440001592040062,
+      "retrieval_time_sec": 0.00038350000977516174,
+      "response_time_sec": 0.00038350000977516174
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Lucas father",
+      "memory": "Lucas father",
+      "question": "Who Lucas?",
+      "expected_answer": "Lucas is your father.",
+      "actual_answer": "Lucas is your father.",
+      "expected_fields": {
+        "person": "Lucas",
+        "relationship": "father"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Lucas",
+        "relationship": "father",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00018719997024163604,
+      "retrieval_time_sec": 0.00045650004176422954,
+      "response_time_sec": 0.00045650004176422954
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Sophia sister",
+      "memory": "Sophia sister",
+      "question": "Who Sophia?",
+      "expected_answer": "Sophia is your sister.",
+      "actual_answer": "Sophia is your sister.",
+      "expected_fields": {
+        "person": "Sophia",
+        "relationship": "sister"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Sophia",
+        "relationship": "sister",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00013489997945725918,
+      "retrieval_time_sec": 0.00039199995808303356,
+      "response_time_sec": 0.00039199995808303356
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Mason brother",
+      "memory": "Mason brother",
+      "question": "Who Mason?",
+      "expected_answer": "Mason is your brother.",
+      "actual_answer": "Mason is your brother.",
+      "expected_fields": {
+        "person": "Mason",
+        "relationship": "brother"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Mason",
+        "relationship": "brother",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0001317000132985413,
+      "retrieval_time_sec": 0.0003892999957315624,
+      "response_time_sec": 0.0003892999957315624
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "John neighbor",
+      "memory": "John neighbor",
+      "question": "Who John?",
+      "expected_answer": "John is your neighbor.",
+      "actual_answer": "John is your neighbor.",
+      "expected_fields": {
+        "person": "John",
+        "relationship": "neighbor"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "John",
+        "relationship": "neighbor",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00012809998588636518,
+      "retrieval_time_sec": 0.0004034999874420464,
+      "response_time_sec": 0.0004034999874420464
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Harper friend",
+      "memory": "Harper friend",
+      "question": "Who Harper?",
+      "expected_answer": "Harper is your friend.",
+      "actual_answer": "Harper is your friend.",
+      "expected_fields": {
+        "person": "Harper",
+        "relationship": "friend"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Harper",
+        "relationship": "friend",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00013679999392479658,
+      "retrieval_time_sec": 0.000519299996085465,
+      "response_time_sec": 0.000519299996085465
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "James grandson",
+      "memory": "James grandson",
+      "question": "Who James?",
+      "expected_answer": "James is your grandson.",
+      "actual_answer": "James is your grandson.",
+      "expected_fields": {
+        "person": "James",
+        "relationship": "grandson"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "James",
+        "relationship": "grandson",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00012939999578520656,
+      "retrieval_time_sec": 0.00039160001324489713,
+      "response_time_sec": 0.00039160001324489713
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Sarah daughter",
+      "memory": "Sarah daughter",
+      "question": "Who Sarah?",
+      "expected_answer": "Sarah is your daughter.",
+      "actual_answer": "Sarah is your daughter.",
+      "expected_fields": {
+        "person": "Sarah",
+        "relationship": "daughter"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Sarah",
+        "relationship": "daughter",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00012919999426230788,
+      "retrieval_time_sec": 0.0004034999874420464,
+      "response_time_sec": 0.0004034999874420464
+    },
+    {
+      "mode": "noisy",
+      "category": "relationship",
+      "input": "Grace sister",
+      "memory": "Grace sister",
+      "question": "Who Grace?",
+      "expected_answer": "Grace is your sister.",
+      "actual_answer": "Grace is your sister.",
+      "expected_fields": {
+        "person": "Grace",
+        "relationship": "sister"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Grace",
+        "relationship": "sister",
+        "event": "",
+        "location": "",
+        "date": "",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00012589996913447976,
+      "retrieval_time_sec": 0.00039379997178912163,
+      "response_time_sec": 0.00039379997178912163
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Emma visiting Saturday",
+      "memory": "Emma visiting Saturday",
+      "question": "When Emma visiting?",
+      "expected_answer": "Emma is visiting Saturday.",
+      "actual_answer": "Emma is visiting Saturday.",
+      "expected_fields": {
+        "person": "Emma",
+        "event": "visiting",
+        "date": "Saturday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Emma",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Saturday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00022109999554231763,
+      "retrieval_time_sec": 0.0004211000050418079,
+      "response_time_sec": 0.0004211000050418079
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Doctor Tuesday two pm",
+      "memory": "Doctor Tuesday two pm",
+      "question": "When doctor appointment?",
+      "expected_answer": "Your doctor is Tuesday at 2 PM.",
+      "actual_answer": "Your doctor is Tuesday at 2 PM.",
+      "expected_fields": {
+        "event": "doctor",
+        "date": "Tuesday",
+        "time": "2 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "doctor",
+        "location": "",
+        "date": "Tuesday",
+        "time": "2 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00029559998074546456,
+      "retrieval_time_sec": 0.0004267999902367592,
+      "response_time_sec": 0.0004267999902367592
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Doctor appointment Tuesday two pm",
+      "memory": "Doctor appointment Tuesday two pm",
+      "question": "When doctor appointment?",
+      "expected_answer": "Your doctor appointment is Tuesday at 2 PM.",
+      "actual_answer": "Your doctor appointment is Tuesday at 2 PM.",
+      "expected_fields": {
+        "event": "doctor appointment",
+        "date": "Tuesday",
+        "time": "2 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "doctor appointment",
+        "location": "",
+        "date": "Tuesday",
+        "time": "2 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002533000078983605,
+      "retrieval_time_sec": 0.000495100044645369,
+      "response_time_sec": 0.000495100044645369
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Dentist Friday ten am",
+      "memory": "Dentist Friday ten am",
+      "question": "When dentist appointment?",
+      "expected_answer": "Your dentist is Friday at 10 AM.",
+      "actual_answer": "Your dentist is Friday at 10 AM.",
+      "expected_fields": {
+        "event": "dentist",
+        "date": "Friday",
+        "time": "10 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "dentist",
+        "location": "",
+        "date": "Friday",
+        "time": "10 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002686000079847872,
+      "retrieval_time_sec": 0.00043289997847750783,
+      "response_time_sec": 0.00043289997847750783
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Dentist appointment Friday ten am",
+      "memory": "Dentist appointment Friday ten am",
+      "question": "When dentist appointment?",
+      "expected_answer": "Your dentist appointment is Friday at 10 AM.",
+      "actual_answer": "Your dentist appointment is Friday at 10 AM.",
+      "expected_fields": {
+        "event": "dentist appointment",
+        "date": "Friday",
+        "time": "10 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "dentist appointment",
+        "location": "",
+        "date": "Friday",
+        "time": "10 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002484999713487923,
+      "retrieval_time_sec": 0.0004409999819472432,
+      "response_time_sec": 0.0004409999819472432
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Therapy appointment Monday nine am",
+      "memory": "Therapy appointment Monday nine am",
+      "question": "When therapy appointment?",
+      "expected_answer": "Your therapy appointment is Monday at 9 AM.",
+      "actual_answer": "Your therapy appointment is Monday at 9 AM.",
+      "expected_fields": {
+        "event": "therapy appointment",
+        "date": "Monday",
+        "time": "9 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "therapy appointment",
+        "location": "",
+        "date": "Monday",
+        "time": "9 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002449999446980655,
+      "retrieval_time_sec": 0.00043809995986521244,
+      "response_time_sec": 0.00043809995986521244
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Haircut Wednesday three pm",
+      "memory": "Haircut Wednesday three pm",
+      "question": "When haircut?",
+      "expected_answer": "Your haircut is Wednesday at 3 PM.",
+      "actual_answer": "Your haircut is Wednesday at 3 PM.",
+      "expected_fields": {
+        "event": "haircut",
+        "date": "Wednesday",
+        "time": "3 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "haircut",
+        "location": "",
+        "date": "Wednesday",
+        "time": "3 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.000318799982778728,
+      "retrieval_time_sec": 0.00042589998338371515,
+      "response_time_sec": 0.00042589998338371515
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Eye doctor Thursday eleven am",
+      "memory": "Eye doctor Thursday eleven am",
+      "question": "When eye doctor?",
+      "expected_answer": "Your eye doctor is Thursday at 11 AM.",
+      "actual_answer": "Your eye doctor is Thursday at 11 AM.",
+      "expected_fields": {
+        "event": "eye doctor",
+        "date": "Thursday",
+        "time": "11 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "eye doctor",
+        "location": "",
+        "date": "Thursday",
+        "time": "11 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00033380003878846765,
+      "retrieval_time_sec": 0.0004249999765306711,
+      "response_time_sec": 0.0004249999765306711
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Lunch meeting Friday noon",
+      "memory": "Lunch meeting Friday noon",
+      "question": "When lunch meeting?",
+      "expected_answer": "Your lunch meeting is Friday at 12 PM.",
+      "actual_answer": "Your lunch meeting is Friday at 12 PM.",
+      "expected_fields": {
+        "event": "lunch meeting",
+        "date": "Friday",
+        "time": "12 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "lunch meeting",
+        "location": "",
+        "date": "Friday",
+        "time": "12 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00021799997193738818,
+      "retrieval_time_sec": 0.00043350004125386477,
+      "response_time_sec": 0.00043350004125386477
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Medication reminder Monday eight am",
+      "memory": "Medication reminder Monday eight am",
+      "question": "When medication reminder?",
+      "expected_answer": "You have a reminder to take medication Monday at 8 AM.",
+      "actual_answer": "You have a reminder to take medication Monday at 8 AM.",
+      "expected_fields": {
+        "type": "reminder",
+        "task": "take medication",
+        "date": "Monday",
+        "time": "8 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "",
+        "date": "Monday",
+        "time": "8 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00015799998072907329,
+      "retrieval_time_sec": 0.00048420001985505223,
+      "response_time_sec": 0.00048420001985505223
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Sarah visit Tuesday",
+      "memory": "Sarah visit Tuesday",
+      "question": "When Sarah visit?",
+      "expected_answer": "Sarah is visiting Tuesday.",
+      "actual_answer": "Sarah is visiting Tuesday.",
+      "expected_fields": {
+        "person": "Sarah",
+        "event": "visiting",
+        "date": "Tuesday"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "Sarah",
+        "relationship": "",
+        "event": "visiting",
+        "location": "",
+        "date": "Tuesday",
+        "time": ""
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00020710000535473228,
+      "retrieval_time_sec": 0.0006529000238515437,
+      "response_time_sec": 0.0006529000238515437
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Bank meeting Wednesday two pm",
+      "memory": "Bank meeting Wednesday two pm",
+      "question": "When bank meeting?",
+      "expected_answer": "Your bank meeting is Wednesday at 2 PM.",
+      "actual_answer": "Your bank meeting is Wednesday at 2 PM.",
+      "expected_fields": {
+        "event": "bank meeting",
+        "date": "Wednesday",
+        "time": "2 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "bank meeting",
+        "location": "",
+        "date": "Wednesday",
+        "time": "2 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00023860001238062978,
+      "retrieval_time_sec": 0.00042810000013560057,
+      "response_time_sec": 0.00042810000013560057
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Clinic Thursday ten am",
+      "memory": "Clinic Thursday ten am",
+      "question": "When clinic appointment?",
+      "expected_answer": "Your clinic is Thursday at 10 AM.",
+      "actual_answer": "Your clinic is Thursday at 10 AM.",
+      "expected_fields": {
+        "event": "clinic",
+        "date": "Thursday",
+        "time": "10 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "clinic",
+        "location": "",
+        "date": "Thursday",
+        "time": "10 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002787999692372978,
+      "retrieval_time_sec": 0.00041660002898424864,
+      "response_time_sec": 0.00041660002898424864
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Exercise reminder Saturday nine am",
+      "memory": "Exercise reminder Saturday nine am",
+      "question": "When exercise reminder?",
+      "expected_answer": "You have a reminder to exercise Saturday at 9 AM.",
+      "actual_answer": "You have a reminder to exercise Saturday at 9 AM.",
+      "expected_fields": {
+        "type": "reminder",
+        "task": "exercise",
+        "date": "Saturday",
+        "time": "9 AM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "",
+        "date": "Saturday",
+        "time": "9 AM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.00016230001347139478,
+      "retrieval_time_sec": 0.0004589000018313527,
+      "response_time_sec": 0.0004589000018313527
+    },
+    {
+      "mode": "noisy",
+      "category": "event",
+      "input": "Family meeting Sunday four pm",
+      "memory": "Family meeting Sunday four pm",
+      "question": "When family meeting?",
+      "expected_answer": "Your family meeting is Sunday at 4 PM.",
+      "actual_answer": "Your family meeting is Sunday at 4 PM.",
+      "expected_fields": {
+        "event": "family meeting",
+        "date": "Sunday",
+        "time": "4 PM"
+      },
+      "actual_fields": {
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "family meeting",
+        "location": "",
+        "date": "Sunday",
+        "time": "4 PM"
+      },
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "extraction_time_sec": 0.0002579999854788184,
+      "retrieval_time_sec": 0.00044319999869912863,
+      "response_time_sec": 0.00044319999869912863
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I confused.",
+      "memory": "",
+      "question": "I confused.",
+      "expected_answer": "It's okay. Take your time. I'm here with you.",
+      "actual_answer": "It's okay. Take your time. I'm here with you.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 0.0012797000235877931,
+      "response_time_sec": 0.0012797000235877931
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I am confused.",
+      "memory": "",
+      "question": "I am confused.",
+      "expected_answer": "It's okay. Take your time. I'm here with you.",
+      "actual_answer": "It's okay. Take your time. I'm here with you.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 7.599999662488699e-06,
+      "response_time_sec": 7.599999662488699e-06
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I scared.",
+      "memory": "",
+      "question": "I scared.",
+      "expected_answer": "You are safe. Let's figure things out together.",
+      "actual_answer": "You are safe. Let's figure things out together.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 4.1000021155923605e-05,
+      "response_time_sec": 4.1000021155923605e-05
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I'm scared.",
+      "memory": "",
+      "question": "I'm scared.",
+      "expected_answer": "You are safe. Let's figure things out together.",
+      "actual_answer": "You are safe. Let's figure things out together.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 5.999987479299307e-06,
+      "response_time_sec": 5.999987479299307e-06
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I afraid.",
+      "memory": "",
+      "question": "I afraid.",
+      "expected_answer": "You are safe. Let's figure things out together.",
+      "actual_answer": "You are safe. Let's figure things out together.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 3.7299992982298136e-05,
+      "response_time_sec": 3.7299992982298136e-05
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I worried.",
+      "memory": "",
+      "question": "I worried.",
+      "expected_answer": "You are safe. Let's figure things out together.",
+      "actual_answer": "You are safe. Let's figure things out together.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 3.279995871707797e-05,
+      "response_time_sec": 3.279995871707797e-05
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "Where am I?",
+      "memory": "",
+      "question": "Where am I?",
+      "expected_answer": "You are safe. I am here to help.",
+      "actual_answer": "You are safe. I am here to help.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 0.0001694000093266368,
+      "response_time_sec": 0.0001694000093266368
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "Who are you?",
+      "memory": "",
+      "question": "Who are you?",
+      "expected_answer": "I am your assistant. I'm here to help you remember things.",
+      "actual_answer": "I am your assistant. I'm here to help you remember things.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 4.269997589290142e-05,
+      "response_time_sec": 4.269997589290142e-05
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I don't remember.",
+      "memory": "",
+      "question": "I don't remember.",
+      "expected_answer": "It's okay. I can help you remember.",
+      "actual_answer": "It's okay. I can help you remember.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 9.500014130026102e-06,
+      "response_time_sec": 9.500014130026102e-06
+    },
+    {
+      "mode": "comfort",
+      "category": "comfort",
+      "input": "I cannot remember.",
+      "memory": "",
+      "question": "I cannot remember.",
+      "expected_answer": "It's okay. I can help you remember.",
+      "actual_answer": "It's okay. I can help you remember.",
+      "expected_fields": {},
+      "actual_fields": {},
+      "extraction_ok": true,
+      "retrieval_ok": true,
+      "comfort_ok": true,
+      "extraction_time_sec": 0.0,
+      "retrieval_time_sec": 8.300004992634058e-06,
+      "response_time_sec": 8.300004992634058e-06
+    }
+  ]
+}

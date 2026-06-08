@@ -1,0 +1,562 @@
+import whisper
+import joblib
+import sounddevice as sd
+from scipy.io.wavfile import write
+import json
+import os
+import pyttsx3
+import requests
+import re
+import time
+
+STOPWORDS = {
+    "the", "and", "for", "with", "that", "this", "you", "your", "where",
+    "what", "when", "who", "why", "how", "are", "is", "was", "were", "did",
+    "does", "do", "my", "our", "his", "her", "their", "a", "an", "to", "of",
+    "in", "on", "at", "by", "from", "it", "its"
+}
+
+
+def tokenize(text):
+    return {
+        token
+        for token in re.findall(r"[a-z0-9]+", text.lower())
+        if len(token) > 1 and token not in STOPWORDS
+    }
+
+
+def singularize(word):
+    if len(word) > 3 and word.endswith("ies"):
+        return word[:-3] + "y"
+    if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+        return word[:-1]
+    return word
+
+
+def normalized_tokens(text):
+    return {singularize(token) for token in tokenize(text)}
+
+
+def clean_phrase(text):
+    text = re.sub(r"[.?!,]+$", "", text.strip())
+    text = re.sub(r"\b(right now|today|tonight|this morning|this afternoon)\b", "", text, flags=re.I)
+    return " ".join(text.split())
+
+
+def extract_item_location_from_text(text):
+    patterns = [
+        r"\b(?:my|the|our|his|her|their)\s+(.+?)\s+(?:is|are|was|were)\s+(in|on|at|inside|near|beside|under|over)\s+(?:the\s+)?(.+)",
+        r"\b(?:i|we)\s+(?:put|left|placed|kept|stored)\s+(?:my|the|our|his|her|their)?\s*(.+?)\s+(in|on|at|inside|near|beside|under|over)\s+(?:the\s+)?(.+)",
+    ]
+
+    for pattern in patterns:
+        match = re.search(pattern, text, re.I)
+        if match:
+            item = clean_phrase(match.group(1))
+            preposition = match.group(2).lower()
+            location = clean_phrase(match.group(3))
+            return item, preposition, location
+
+    return "", "", ""
+
+
+def memory_search_text(memory):
+    return " ".join([
+        memory.get("original_text", ""),
+        memory.get("item", ""),
+        memory.get("person", ""),
+        memory.get("location", "")
+    ])
+
+
+def location_phrase(memory):
+    location = memory.get("location", "")
+    if not location:
+        return ""
+
+    preposition = memory.get("location_preposition", "")
+    if not preposition:
+        original = memory.get("original_text", "")
+        match = re.search(
+            r"\b(in|on|at|inside|near|beside|under|over)\s+(?:the\s+)?"
+            + re.escape(location) + r"\b",
+            original,
+            re.I
+        )
+        preposition = match.group(1).lower() if match else "in"
+
+    article = "" if location.lower().startswith(("the ", "my ", "our ", "his ", "her ", "their ")) else "the "
+    return f"{preposition} {article}{location}"
+
+
+def infer_item(memory, question=""):
+    item = memory.get("item", "")
+    if item:
+        return item
+
+    original_item, _, _ = extract_item_location_from_text(memory.get("original_text", ""))
+    if original_item:
+        return original_item
+
+    question_tokens = normalized_tokens(question)
+    memory_tokens = normalized_tokens(memory_search_text(memory))
+    overlap = question_tokens & memory_tokens
+    if overlap:
+        return sorted(overlap, key=len, reverse=True)[0]
+
+    return ""
+
+
+def is_plural_phrase(phrase):
+    words = re.findall(r"[a-z0-9]+", phrase.lower())
+    return bool(words and words[-1].endswith("s") and not words[-1].endswith("ss"))
+
+
+def has_clear_location_pattern(text):
+    item, _, location = extract_item_location_from_text(text)
+    return bool(item and location)
+
+
+def is_vague_value(value):
+    if not value:
+        return True
+
+    words = normalized_tokens(value)
+    vague_words = {"unknown", "none", "nothing", "cause", "thing", "stuff"}
+    return not words or bool(words & vague_words)
+
+
+def is_useful_memory(memory, original_text):
+    text = original_text.strip()
+    words = re.findall(r"[a-z0-9]+", text.lower())
+
+    if len(words) < 3:
+        return False
+
+    item = memory.get("item", "").strip()
+    person = memory.get("person", "").strip()
+    relationship = memory.get("relationship", "").strip()
+    event = memory.get("event", "").strip()
+    location = memory.get("location", "").strip()
+    date = memory.get("date", "").strip()
+    time_value = memory.get("time", "").strip()
+
+    has_when = bool(date or time_value)
+
+    if item and location:
+        return True
+
+    if person and relationship and not is_vague_value(relationship):
+        return True
+
+    if person and event and (has_when or not is_vague_value(event)):
+        return True
+
+    if event and has_when and not is_vague_value(event):
+        return True
+
+    if has_clear_location_pattern(text):
+        return True
+
+    return False
+
+# ---------- SPEAK ----------
+def speak(text):
+    print(text)
+
+    import subprocess
+
+    subprocess.run([
+        "python",
+        "edge_speaker.py",
+        text
+    ])
+# ---------- MEMORY ----------
+def load_memories():
+    memories = []
+    if not os.path.exists("structured_memories.json"):
+        return memories
+
+    with open("structured_memories.json", "r") as file:
+        for line in file:
+            try:
+                memories.append(json.loads(line))
+            except:
+                pass
+    return memories
+
+
+def save_memories(memories):
+    with open("structured_memories.json", "w") as file:
+        for memory in memories:
+            file.write(json.dumps(memory) + "\n")
+
+
+def extract_memory(text):
+    lower = text.lower()
+
+    memory = {
+        "original_text": text,
+        "type": "general",
+        "item": "",
+        "person": "",
+        "relationship": "",
+        "event": "",
+        "location": "",
+        "location_preposition": "",
+        "time": "",
+        "date": ""
+    }
+
+    if "granddaughter" in lower:
+        memory["type"] = "person"
+        memory["relationship"] = "granddaughter"
+    elif "grandson" in lower:
+        memory["type"] = "person"
+        memory["relationship"] = "grandson"
+    elif "daughter" in lower:
+        memory["type"] = "person"
+        memory["relationship"] = "daughter"
+    elif "son" in lower:
+        memory["type"] = "person"
+        memory["relationship"] = "son"
+
+    if "visiting" in lower or "visit" in lower:
+        memory["type"] = "person_event"
+        memory["event"] = "visiting"
+
+    if memory["type"] in ["person", "person_event"]:
+        words = text.replace(".", "").replace(",", "").split()
+        for word in words:
+            if word.istitle():
+                memory["person"] = word
+                break
+
+    item, preposition, location = extract_item_location_from_text(text)
+    if item:
+        memory["item"] = item
+    if location:
+        memory["location"] = location
+        memory["location_preposition"] = preposition
+
+    if "4am" in lower or "4 am" in lower:
+        memory["time"] = "4 AM"
+    elif "2pm" in lower or "2 pm" in lower:
+        memory["time"] = "2 PM"
+
+    if "monday" in lower:
+        memory["date"] = "Monday"
+    elif "tuesday" in lower:
+        memory["date"] = "Tuesday"
+    elif "saturday" in lower:
+        memory["date"] = "Saturday"
+    elif "sunday" in lower:
+        memory["date"] = "Sunday"
+
+    return memory
+def extract_memory_with_ai(text):
+
+    prompt = f"""
+You are extracting memory for an Alzheimer's assistant.
+
+Return ONLY valid JSON.
+No explanation.
+No markdown.
+Never use null.
+Use empty strings for unknown fields.
+
+Sentence: {text}
+
+Return:
+{{
+  "type": "",
+  "person": "",
+  "relationship": "",
+  "event": "",
+  "item": "",
+  "location": "",
+  "time": "",
+  "date": ""
+}}
+"""
+
+    try:
+        response = requests.post(
+            "http://localhost:11434/api/generate",
+            json={
+                "model": "llama3.2:3b",
+                "prompt": prompt,
+                "stream": False
+            },
+            timeout=30
+        )
+
+        raw = response.json()["response"]
+        
+        match = re.search(r"\{.*\}", raw, re.DOTALL)
+
+        if not match:
+            return extract_memory(text)
+
+        memory = json.loads(match.group(0))
+
+        # If Ollama returns empty JSON, use old rule-based extraction
+        if memory == {}:
+            memory = extract_memory(text)
+
+        fallback = extract_memory(text)
+        for key in [
+            "type", "person", "relationship", "event", "item",
+            "location", "location_preposition", "time", "date"
+        ]:
+            if not memory.get(key):
+                memory[key] = fallback.get(key, "")
+
+        memory["original_text"] = text
+
+        print("\nAI Extracted:")
+        print(memory)
+
+        return memory
+
+    except Exception as e:
+        print("AI extraction failed:", e)
+
+        return extract_memory(text)
+
+def normalize_item(item):
+    return " ".join(singularize(token) for token in tokenize(item))
+
+
+
+def save_or_update(new_memory):
+    memories = load_memories()
+
+    if "original_text" not in new_memory:
+        new_memory["original_text"] = ""
+
+    new_item = normalize_item(new_memory.get("item", ""))
+
+    for i in range(len(memories)):
+        old = memories[i]
+        old_item = normalize_item(old.get("item", ""))
+
+        if new_memory.get("person") and old.get("person") == new_memory.get("person") and old.get("type") == new_memory.get("type"):
+            memories[i] = new_memory
+            save_memories(memories)
+            return "Updated memory."
+
+        if new_item and old_item == new_item:
+            memories[i] = new_memory
+            save_memories(memories)
+            return "Updated memory."
+
+    memories.append(new_memory)
+    save_memories(memories)
+    return "Saved memory."
+# ---------- QUESTIONS ----------
+def find_relevant_memories(question, memories):
+    question_tokens = normalized_tokens(question)
+    if not question_tokens:
+        return []
+
+    relevant = []
+    for memory in memories:
+        original_tokens = normalized_tokens(memory.get("original_text", ""))
+        item_tokens = normalized_tokens(memory.get("item", ""))
+        person_tokens = normalized_tokens(memory.get("person", ""))
+        location_tokens = normalized_tokens(memory.get("location", ""))
+        all_tokens = original_tokens | item_tokens | person_tokens | location_tokens
+
+        overlap = question_tokens & all_tokens
+        if not overlap:
+            continue
+
+        score = len(overlap)
+        score += 2 * len(question_tokens & item_tokens)
+        score += 2 * len(question_tokens & person_tokens)
+        score += len(question_tokens & location_tokens)
+        score += len(question_tokens & original_tokens) / max(len(question_tokens), 1)
+
+        relevant.append((score, memory))
+
+    relevant.sort(reverse=True, key=lambda x: x[0])
+    return [memory for score, memory in relevant[:3]]
+
+def answer_question(text):
+    import requests
+
+    memories = load_memories()
+    relevant_memories = find_relevant_memories(text, memories)
+    lower = text.lower()
+
+    if len(relevant_memories) == 0:
+        return "I do not know yet."
+
+    memories = relevant_memories
+
+    # Fast path for location questions
+    if "where" in lower:
+        for memory in memories:
+            item = infer_item(memory, text)
+            place = location_phrase(memory)
+
+            if item and place:
+                if is_plural_phrase(item):
+                    return f"Your {item} are {place}."
+                else:
+                    return f"Your {item} is {place}."
+
+        # If retrieval found a close original sentence but structured fields are thin,
+        # let the answering model read the original_text instead of guessing.
+
+    if len(memories) == 0:
+        return "I do not know yet."
+
+    memory_text = ""
+
+    for i, memory in enumerate(memories, start=1):
+        original = memory.get("original_text", "")
+
+        item = memory.get("item", "")
+        person = memory.get("person", "")
+        relationship = memory.get("relationship", "")
+        event = memory.get("event", "")
+        location = memory.get("location", "")
+        time = memory.get("time", "")
+        date = memory.get("date", "")
+
+        memory_text += f"{i}. Original: {original}\n"
+        memory_text += f"   Item: {item}\n"
+        memory_text += f"   Person: {person}\n"
+        memory_text += f"   Relationship: {relationship}\n"
+        memory_text += f"   Event: {event}\n"
+        memory_text += f"   Location: {location}\n"
+        memory_text += f"   Location Preposition: {memory.get('location_preposition', '')}\n"
+        memory_text += f"   Time: {time}\n"
+        memory_text += f"   Date: {date}\n\n"
+
+    prompt = f"""
+You are a memory assistant.
+
+Answer the user's question using ONLY the saved memories below.
+Use both the Original sentence and the structured fields.
+If the question asks "where", look for matching items and locations.
+If the wording is similar, still match it. For example, "car key" and "my car key" are the same.
+If the answer is not in the memories, say only: "I do not know yet."
+
+Be short, gentle, and clear.
+Do not explain your reasoning.
+Answer in 10 words or fewer.
+Return only ONE answer sentence.
+Do not list multiple memories.
+Choose the single best matching memory.
+Do not say "I have a memory of".
+Do not add uncertainty if the memory contains the answer.
+If location is available, answer directly.
+For example:
+Question: Where is my car key?
+Memory: My car key is in the car.
+Answer: Your car key is in the car.
+
+Saved memories:
+{memory_text}
+
+Question:
+{text}
+
+Answer:
+"""
+
+    try:
+        response = requests.post(
+            "http://localhost:11434/api/generate",
+            json={
+                "model": "qwen2.5:0.5b",
+                "prompt": prompt,
+                "stream": False
+            },
+            timeout=60
+        )
+
+        answer = response.json()["response"].strip()
+        return answer
+
+    except Exception as e:
+        print("Ollama answer failed:", e)
+        return "I had trouble checking my memories."
+
+# ---------- START ----------
+print("Loading Whisper...")
+whisper_model = whisper.load_model("tiny")
+
+print("Loading Memory AI...")
+memory_model = joblib.load("memory_classifier.pkl")
+
+sample_rate = 16000
+seconds = 6
+
+print("Memory assistant started. I will listen continuously. Say stop assistant to quit.")
+
+while True:
+    print("\nListening...")
+    audio = sd.rec(int(seconds * sample_rate), samplerate=sample_rate, channels=1)
+    sd.wait()
+
+    write("assistant_audio.wav", sample_rate, audio)
+
+    start = time.time()
+
+    result = whisper_model.transcribe(
+        "assistant_audio.wav",
+        fp16=False,
+        language="en"
+    )
+
+    print("Whisper:", round(time.time() - start, 2), "sec")
+    text = result["text"].strip()
+
+    if text == "":
+        continue
+
+    print("You said:", text)
+    lower = text.lower()
+
+    stop_phrases = [
+        "stop assistant",
+        "stop assisted",
+        "stop assist",
+        "quit",
+        "exit"
+    ]
+
+    if any(phrase in lower for phrase in stop_phrases):
+        speak("Goodbye.")
+        break
+
+    # QUESTIONS FIRST
+    if (
+        "who is" in lower
+        or "where" in lower
+        or "remember today" in lower
+        or "summary" in lower
+    ):
+        start = time.time()
+
+        answer = answer_question(text)
+
+        print("Ollama:", round(time.time() - start, 2), "sec")
+
+        speak(answer)
+        continue
+
+    # THEN SAVE MEMORIES
+    memory = extract_memory_with_ai(text)
+
+    if is_useful_memory(memory, text):
+        message = save_or_update(memory)
+        print(message)
+    else:
+        print("Ignored.")
+
+    continue

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#52796f" />
+  <title>Remember — A quiet companion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- ===================== Top bar ===================== -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10z"/>
+          </svg>
+        </span>
+        <h1>Remember</h1>
+      </div>
+
+      <button id="voiceToggle" class="pill is-on" type="button" aria-pressed="true">
+        <span class="pill-dot" aria-hidden="true"></span>
+        <span id="voiceLabel">Voice On</span>
+      </button>
+    </header>
+
+    <!-- ===================== Mode switch ===================== -->
+    <div class="modeswitch" role="group" aria-label="Choose mode">
+      <button id="modePatient" class="mode-btn is-active" type="button" aria-pressed="true">Patient</button>
+      <button id="modeCaregiver" class="mode-btn" type="button" aria-pressed="false">Caregiver</button>
+      <span class="mode-indicator" aria-hidden="true"></span>
+    </div>
+
+    <!-- ===================== PATIENT MODE ===================== -->
+    <main id="patientPanel" class="panel">
+
+      <section class="stage">
+        <div id="micWrap" class="mic-wrap">
+          <span class="ring ring-presence" aria-hidden="true"></span>
+          <span class="ring ring-a" aria-hidden="true"></span>
+          <span class="ring ring-b" aria-hidden="true"></span>
+          <button id="micBtn" class="mic" type="button" aria-label="Tap to speak">
+            <span class="mic-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="2" width="6" height="12" rx="3"/>
+                <path d="M5 11a7 7 0 0 0 14 0"/>
+                <line x1="12" y1="18" x2="12" y2="22"/>
+                <line x1="8" y1="22" x2="16" y2="22"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <p id="statusLine" class="status-line"><span class="status-dot" aria-hidden="true"></span><span id="statusText">Ready</span></p>
+      </section>
+
+      <!-- The companion's single, gentle answer -->
+      <section id="answerCard" class="answer-card" aria-live="polite" hidden>
+        <p id="answerText"></p>
+      </section>
+
+      <!-- Soft notice (permissions / unsupported) -->
+      <p id="notice" class="notice" role="status" hidden></p>
+
+      <!-- Tiny quiet status, e.g. "Memory saved" -->
+      <p id="quietStatus" class="quiet" aria-live="polite"></p>
+
+      <!-- Controls -->
+      <div class="patient-controls">
+        <button id="patientRemindersBtn" class="ghost-btn" type="button">What are my reminders?</button>
+        <button id="patientSummaryBtn" class="ghost-btn" type="button">What should I remember today?</button>
+
+        <button id="continuousToggle" class="pill is-on" type="button" aria-pressed="true">
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span>Always listening</span>
+        </button>
+
+        <div class="stop-row">
+          <button id="stopListenBtn" class="ghost-btn" type="button" hidden>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+            Stop listening
+          </button>
+          <button id="stopSpeakBtn" class="ghost-btn" type="button" hidden>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+            Stop speaking
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===================== CAREGIVER MODE ===================== -->
+    <main id="caregiverPanel" class="panel" hidden>
+      <section id="caregiverAuth" class="cg-card">
+        <h2>Caregiver access</h2>
+        <p class="cg-sub">Enter the caregiver PIN to add or update memories.</p>
+        <input id="caregiverPin" class="cg-input" type="password" inputmode="numeric" autocomplete="current-password" placeholder="PIN" />
+        <button id="caregiverLoginBtn" class="cg-send" type="button">
+          <span>Unlock</span>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p id="caregiverAuthStatus" class="quiet" aria-live="polite"></p>
+      </section>
+
+      <div id="caregiverTools" hidden>
+        <section class="cg-card">
+          <h2>Add a memory</h2>
+          <p class="cg-sub">Type something for the assistant to remember, then send.</p>
+          <textarea id="cgInput" class="cg-input" rows="3" placeholder="e.g. Emma is your daughter. She visits on Sundays." enterkeyhint="send"></textarea>
+          <button id="cgSendBtn" class="cg-send" type="button">
+            <span>Send</span>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <button id="caregiverLogoutBtn" class="ghost-btn" type="button">Logout</button>
+          <p id="cgStatus" class="quiet" aria-live="polite"></p>
+        </section>
+
+        <section class="cg-card">
+          <h2>Reminders</h2>
+          <p class="cg-sub">Add a reminder for the patient to ask about later.</p>
+          <textarea id="reminderInput" class="cg-input" rows="2" placeholder="e.g. Remind me to take pills at 8 PM." enterkeyhint="send"></textarea>
+          <button id="addReminderBtn" class="cg-send" type="button">
+            <span>Add Reminder</span>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <button id="viewRemindersBtn" class="ghost-btn" type="button">View Reminders</button>
+        </section>
+
+        <section id="cgResponse" class="cg-response" aria-live="polite" hidden>
+          <span class="cg-response-label">Assistant</span>
+          <p id="cgResponseText"></p>
+        </section>
+
+        <section class="examples">
+          <h3>Quick examples</h3>
+          <div class="example-grid">
+            <button class="example" type="button" data-fill="Your glasses are on the nightstand.">Glasses are on the nightstand</button>
+            <button class="example" type="button" data-fill="Emma is your daughter.">Emma is your daughter</button>
+            <button class="example" type="button" data-fill="Your doctor appointment is Tuesday at 10 in the morning.">Doctor appointment Tuesday 10am</button>
+            <button class="example" type="button" data-fill="You took your morning medicine already.">Took morning medicine</button>
+          <button class="example" type="button" data-fill="What should I remember today?">What to remember today?</button>
+          <button class="example" type="button" data-fill="Remind me to take pills at 8 PM.">Reminder: pills at 8 PM</button>
+        </div>
+          <p class="examples-hint">Tap one to fill the box, edit if you like, then Send.</p>
+        </section>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

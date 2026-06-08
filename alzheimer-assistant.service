@@ -1,0 +1,20 @@
+[Unit]
+Description=Alzheimer's Memory Assistant FastAPI service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/alzheimer-assistant
+Environment=HOST=0.0.0.0
+Environment=PORT=8001
+EnvironmentFile=-/opt/alzheimer-assistant/.env
+ExecStart=/opt/alzheimer-assistant/.venv/bin/uvicorn app:app --host ${HOST} --port ${PORT}
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

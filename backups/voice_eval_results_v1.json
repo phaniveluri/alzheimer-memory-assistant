@@ -1,0 +1,296 @@
+{
+  "summary": {
+    "total_cases": 20,
+    "voice_transcript_accuracy": 70.0,
+    "voice_answer_accuracy": 95.0,
+    "average_whisper_time_sec": 0.49801014499826124,
+    "average_answer_time_sec": 0.000525154997012578,
+    "failed_cases": 6
+  },
+  "failed_cases": [
+    {
+      "category": "event",
+      "expected_phrase": "When is Emma visiting?",
+      "transcript": "When is the ammo visiting?",
+      "expected_answer": "Emma is visiting Saturday.",
+      "actual_answer": "Your visiting is Saturday."
+    },
+    {
+      "category": "event",
+      "expected_phrase": "When is my doctor appointment?",
+      "transcript": "When is my doctor's appointment?",
+      "expected_answer": "Your doctor appointment is Tuesday at 2 PM.",
+      "actual_answer": "Your doctor appointment is Tuesday at 2 PM."
+    },
+    {
+      "category": "event",
+      "expected_phrase": "When is my dentist appointment?",
+      "transcript": "When is my dentist's point?",
+      "expected_answer": "Your dentist appointment is Friday at 10 AM.",
+      "actual_answer": "Your dentist appointment is Friday at 10 AM."
+    },
+    {
+      "category": "event",
+      "expected_phrase": "When is my medication reminder?",
+      "transcript": "when is where medication will wander?",
+      "expected_answer": "Your medication reminder is Monday at 8 AM.",
+      "actual_answer": "Your medication reminder is Monday at 8 AM."
+    },
+    {
+      "category": "comfort",
+      "expected_phrase": "I am confused.",
+      "transcript": "I'm confused.",
+      "expected_answer": "It's okay. Take your time. I'm here with you.",
+      "actual_answer": "It's okay. Take your time. I'm here with you."
+    },
+    {
+      "category": "comfort",
+      "expected_phrase": "I am scared.",
+      "transcript": "I'm scared.",
+      "expected_answer": "You are safe. Let's figure things out together.",
+      "actual_answer": "You are safe. Let's figure things out together."
+    }
+  ],
+  "results": [
+    {
+      "category": "object",
+      "setup_memory": "My glasses are on the nightstand.",
+      "expected_phrase": "Where are my glasses?",
+      "transcript": "Where are my glasses?",
+      "expected_answer": "Your glasses are on the nightstand.",
+      "actual_answer": "Your glasses are on the nightstand.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 2.073523600003682,
+      "answer_time_sec": 0.001667700009420514
+    },
+    {
+      "category": "object",
+      "setup_memory": "My backpack is in the closet.",
+      "expected_phrase": "Where is my backpack?",
+      "transcript": "Where is my backpack?",
+      "expected_answer": "Your backpack is in the closet.",
+      "actual_answer": "Your backpack is in the closet.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.43427229998633265,
+      "answer_time_sec": 0.0005426999996416271
+    },
+    {
+      "category": "object",
+      "setup_memory": "My coffee cup is on the table.",
+      "expected_phrase": "Where is my coffee cup?",
+      "transcript": "Where is my coffee cup?",
+      "expected_answer": "Your coffee cup is on the table.",
+      "actual_answer": "Your coffee cup is on the table.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.4136869999929331,
+      "answer_time_sec": 0.0004230999911669642
+    },
+    {
+      "category": "object",
+      "setup_memory": "My car key is in the car.",
+      "expected_phrase": "Where is my car key?",
+      "transcript": "Where is my car key?",
+      "expected_answer": "Your car key is in the car.",
+      "actual_answer": "Your car key is in the car.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.42468719999305904,
+      "answer_time_sec": 0.0004923999949824065
+    },
+    {
+      "category": "object",
+      "setup_memory": "My pills are in the drawer.",
+      "expected_phrase": "Where are my pills?",
+      "transcript": "Where are my pills?",
+      "expected_answer": "Your pills are in the drawer.",
+      "actual_answer": "Your pills are in the drawer.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.4191539000021294,
+      "answer_time_sec": 0.0005043999990448356
+    },
+    {
+      "category": "object",
+      "setup_memory": "My phone is on the kitchen counter.",
+      "expected_phrase": "Where is my phone?",
+      "transcript": "Where is my phone?",
+      "expected_answer": "Your phone is on the kitchen counter.",
+      "actual_answer": "Your phone is on the kitchen counter.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.4241879000037443,
+      "answer_time_sec": 0.0005407999851740897
+    },
+    {
+      "category": "relationship",
+      "setup_memory": "Emma is my granddaughter.",
+      "expected_phrase": "Who is Emma?",
+      "transcript": "Who is Emma?",
+      "expected_answer": "Emma is your granddaughter.",
+      "actual_answer": "Emma is your granddaughter.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.4041674000036437,
+      "answer_time_sec": 0.0006078000005800277
+    },
+    {
+      "category": "relationship",
+      "setup_memory": "John is my neighbor.",
+      "expected_phrase": "Who is John?",
+      "transcript": "Who is John?",
+      "expected_answer": "John is your neighbor.",
+      "actual_answer": "John is your neighbor.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.3994261000188999,
+      "answer_time_sec": 0.0006287999858614057
+    },
+    {
+      "category": "relationship",
+      "setup_memory": "Sarah is my daughter.",
+      "expected_phrase": "Who is Sarah?",
+      "transcript": "Who is Sarah?",
+      "expected_answer": "Sarah is your daughter.",
+      "actual_answer": "Sarah is your daughter.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.40288449998479337,
+      "answer_time_sec": 0.0006093999836593866
+    },
+    {
+      "category": "relationship",
+      "setup_memory": "Liam is my grandson.",
+      "expected_phrase": "Who is Liam?",
+      "transcript": "Who is Liam?",
+      "expected_answer": "Liam is your grandson.",
+      "actual_answer": "Liam is your grandson.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.4089751999999862,
+      "answer_time_sec": 0.0006295999919530004
+    },
+    {
+      "category": "relationship",
+      "setup_memory": "Grace is my sister.",
+      "expected_phrase": "Who is Grace?",
+      "transcript": "Who is Grace?",
+      "expected_answer": "Grace is your sister.",
+      "actual_answer": "Grace is your sister.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.4160976999846753,
+      "answer_time_sec": 0.0006200000061653554
+    },
+    {
+      "category": "event",
+      "setup_memory": "Emma is visiting Saturday.",
+      "expected_phrase": "When is Emma visiting?",
+      "transcript": "When is the ammo visiting?",
+      "expected_answer": "Emma is visiting Saturday.",
+      "actual_answer": "Your visiting is Saturday.",
+      "transcript_ok": false,
+      "answer_ok": false,
+      "whisper_time_sec": 0.42017139997915365,
+      "answer_time_sec": 0.0005055000074207783
+    },
+    {
+      "category": "event",
+      "setup_memory": "Doctor appointment Tuesday at 2 PM.",
+      "expected_phrase": "When is my doctor appointment?",
+      "transcript": "When is my doctor's appointment?",
+      "expected_answer": "Your doctor appointment is Tuesday at 2 PM.",
+      "actual_answer": "Your doctor appointment is Tuesday at 2 PM.",
+      "transcript_ok": false,
+      "answer_ok": true,
+      "whisper_time_sec": 0.45019699999829754,
+      "answer_time_sec": 0.0007134999905247241
+    },
+    {
+      "category": "event",
+      "setup_memory": "Dentist appointment Friday at 10 AM.",
+      "expected_phrase": "When is my dentist appointment?",
+      "transcript": "When is my dentist's point?",
+      "expected_answer": "Your dentist appointment is Friday at 10 AM.",
+      "actual_answer": "Your dentist appointment is Friday at 10 AM.",
+      "transcript_ok": false,
+      "answer_ok": true,
+      "whisper_time_sec": 0.42404139999416657,
+      "answer_time_sec": 0.0005224999913480133
+    },
+    {
+      "category": "event",
+      "setup_memory": "Lunch meeting Friday at 12 PM.",
+      "expected_phrase": "When is my lunch meeting?",
+      "transcript": "When is my lunch meeting?",
+      "expected_answer": "Your lunch meeting is Friday at 12 PM.",
+      "actual_answer": "Your lunch meeting is Friday at 12 PM.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.42189220001455396,
+      "answer_time_sec": 0.0006555999862030149
+    },
+    {
+      "category": "event",
+      "setup_memory": "Medication reminder Monday at 8 AM.",
+      "expected_phrase": "When is my medication reminder?",
+      "transcript": "when is where medication will wander?",
+      "expected_answer": "Your medication reminder is Monday at 8 AM.",
+      "actual_answer": "Your medication reminder is Monday at 8 AM.",
+      "transcript_ok": false,
+      "answer_ok": true,
+      "whisper_time_sec": 0.44169370000599883,
+      "answer_time_sec": 0.0007010999834164977
+    },
+    {
+      "category": "comfort",
+      "setup_memory": "",
+      "expected_phrase": "I am confused.",
+      "transcript": "I'm confused.",
+      "expected_answer": "It's okay. Take your time. I'm here with you.",
+      "actual_answer": "It's okay. Take your time. I'm here with you.",
+      "transcript_ok": false,
+      "answer_ok": true,
+      "whisper_time_sec": 0.39510599998175167,
+      "answer_time_sec": 2.7400004910305142e-05
+    },
+    {
+      "category": "comfort",
+      "setup_memory": "",
+      "expected_phrase": "I am scared.",
+      "transcript": "I'm scared.",
+      "expected_answer": "You are safe. Let's figure things out together.",
+      "actual_answer": "You are safe. Let's figure things out together.",
+      "transcript_ok": false,
+      "answer_ok": true,
+      "whisper_time_sec": 0.3849763000034727,
+      "answer_time_sec": 3.2400013878941536e-05
+    },
+    {
+      "category": "comfort",
+      "setup_memory": "",
+      "expected_phrase": "Where am I?",
+      "transcript": "Where am I?",
+      "expected_answer": "You are safe. I am here to help.",
+      "actual_answer": "You are safe. I am here to help.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.39452120001078583,
+      "answer_time_sec": 3.880000440403819e-05
+    },
+    {
+      "category": "comfort",
+      "setup_memory": "",
+      "expected_phrase": "Who are you?",
+      "transcript": "Who are you?",
+      "expected_answer": "I am your assistant. I'm here to help you remember things.",
+      "actual_answer": "I am your assistant. I'm here to help you remember things.",
+      "transcript_ok": true,
+      "answer_ok": true,
+      "whisper_time_sec": 0.406540900003165,
+      "answer_time_sec": 3.960001049563289e-05
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{"type": "memory", "person": "", "relationship": "", "event": "", "item": "pills", "location": "blue drawer"}
+{"original_text": "Pick up prescriptions at 4am on Sunday.", "type": "medical", "item": "prescription", "person": "", "location": "", "time": "4 AM", "date": "Sunday"}
+{"original_text": "Emma is my granddaughter.", "type": "person", "item": "", "person": "Emma", "relationship": "granddaughter", "location": "", "time": "", "date": ""}
+{"original_text": "Emma is visiting Saturday.", "type": "person_event", "item": "", "person": "Emma", "relationship": "", "event": "visiting", "location": "", "time": "", "date": "Saturday"}
+{"type": "", "person": "", "relationship": "", "event": "", "item": "pills", "location": "blue drawer next to the kitchen counter", "time": "", "date": ""}
+{"type": "location", "person": "", "relationship": "", "event": "", "item": "", "location": "kitchen counter", "time": "", "date": ""}
+{"type": "sentence", "person": "", "relationship": "", "event": "", "item": "", "location": "", "time": "", "date": ""}
+{"type": "Event", "person": "", "relationship": "My", "event": "pills are on the kitchen counter.", "item": "", "location": "kitchen counter", "time": "", "date": ""}
+{"type": "", "person": "", "relationship": "", "event": "", "item": "car key", "location": "car", "time": "", "date": ""}
+{"type": "sentence", "person": "", "relationship": "", "event": "", "item": "ice cream", "location": "", "time": "", "date": ""}
+{"type": "object", "person": "", "relationship": "", "event": "", "item": "car keys", "location": "the car", "time": "", "date": ""}
+{"type": "", "person": "", "relationship": "", "event": "on", "item": "remote", "location": "couch"}
+{"original_text": "My wallet is in the bedroom drawer.", "type": "general", "item": "wallet", "person": "", "relationship": "", "event": "", "location": "drawer", "time": "", "date": ""}
+{"original_text": "Coffee cup is on the table.", "type": "general", "item": "", "person": "", "relationship": "", "event": "", "location": "table", "time": "", "date": ""}
+{"type": "sentence", "person": "", "relationship": "", "event": "", "item": "coffee cup", "location": "table", "time": "", "date": ""}
+{"type": "sentence", "person": "", "relationship": "", "event": "", "item": "", "location": "nightstand", "time": "", "date": ""}
+{"type": "Event", "person": "Myself", "relationship": " owns", "event": "putting on glasses", "item": "glasses", "location": "nightstand", "time": "", "date": "", "location_preposition": "on", "original_text": "My glasses are on the nightstand."}
+{"type": "sentence", "person": "", "relationship": "", "event": "in the closet", "item": "backpack", "location": "closet", "location_preposition": "in", "time": "", "date": "", "original_text": "My backpack is in the closet."}
+{"type": "Question", "person": "When", "relationship": "", "event": "visiting", "item": "", "location": "", "time": "", "date": "", "location_preposition": "", "original_text": "When is Emma visiting?"}
+{"type": "sentence", "person": "Emma", "relationship": "granddaughter", "event": "", "item": "", "location": "", "time": "", "date": "", "location_preposition": "", "original_text": "Emma is my granddaughter."}
+{"type": "Event", "person": "", "relationship": "", "event": "Doctor appointment", "item": "", "location": "", "time": "2 PM", "date": "Tuesday", "location_preposition": "", "original_text": "Doctor appointment Tuesday at 2 PM."}
